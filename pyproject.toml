@@ -1,0 +1,23 @@
+[project]
+name = "dayjob"
+version = "0.2.0"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+readme = "README.md"
+description = "Benchmark a working day, not just tokens"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.12,<2", "httpx>=0.27,<1"]
+
+[project.optional-dependencies]
+office = ["python-docx", "python-pptx", "openpyxl", "pypdf", "reportlab"]
+
+[tool.setuptools.package-data]
+dayjob = ["scenarios.json"]
+
+[project.scripts]
+dayjob-work = "dayjob.work:main"
+dayjob = "dayjob.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
