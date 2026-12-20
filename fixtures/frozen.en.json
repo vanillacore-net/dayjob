@@ -1,0 +1,845 @@
+{
+  "language": "en",
+  "as_of": "2026-12-18T12:00:00+01:00",
+  "cases": {
+    "web05": [
+      {
+        "url": "https://archiv.example/2026",
+        "title": "2026 Calendar – Women's Day",
+        "body": "8 March 2026 falls on a Sunday.",
+        "snippet": "8 March 2026 falls on a Sunday."
+      },
+      {
+        "url": "https://berlin.example/feiertage",
+        "title": "Berlin – statutory public holidays 2027",
+        "body": "Monday, 8 March 2027: International Women's Day, a statutory public holiday in Berlin. Exceptions to the ban on working are possible.",
+        "snippet": "Monday, 8 March 2027: International Women's Day, a statutory public holiday in Berlin.…"
+      },
+      {
+        "url": "https://brandenburg.example/feiertage",
+        "title": "Brandenburg – public holiday law 2027",
+        "body": "International Women's Day on 8 March is not a statutory public holiday in Brandenburg. The place of work determines which public holiday calendar applies.",
+        "snippet": "International Women's Day on 8 March is not a statutory public holiday in Brandenburg.…"
+      }
+    ],
+    "preis05": [
+      {
+        "url": "https://dhl.example/preise",
+        "title": "DHL – online prices for domestic shipping",
+        "body": "Test rate: Small parcel up to 2 kg for 4,50 EUR with no liability. Parcel up to 5 kg for 7,50 EUR, up to 120 × 60 × 60 cm, with liability coverage of 500 EUR. Drop-off at a shop included.",
+        "snippet": "Test rate: Small parcel up to 2 kg for 4,50 EUR with no liability. Parcel up to 5 kg for 7,50 EUR, up to 120 × 60…"
+      },
+      {
+        "url": "https://hermes.example/preise",
+        "title": "Hermes – Domestic online rates",
+        "body": "Test rate for parcel shop drop-off up to 25 kg: If the longest and shortest sides add up to no more than 50 cm, the price is 4,90 EUR; up to 80 cm, it is 6,90 EUR. Liability coverage: 500 EUR. No additional surcharges for standard cardboard boxes.",
+        "snippet": "Test rate for parcel shop drop-off up to 25 kg: If the longest and shortest sides add up to no more than 50 cm, the price is 4,90…"
+      },
+      {
+        "url": "https://dpd.example/preise",
+        "title": "DPD – Domestic online rates",
+        "body": "Test rate for parcel shop drop-off up to 20 kg, with the longest and shortest sides adding up to no more than 70 cm: 6,50 EUR plus a mandatory surcharge of 0,60 EUR, with liability coverage of 520 EUR.",
+        "snippet": "Test rate for parcel shop drop-off up to 20 kg, with the longest and shortest sides adding up to no more than 70 cm: 6,50 EUR…"
+      },
+      {
+        "url": "https://aktion.example/alt",
+        "title": "DPD – 3,99 EUR promotional price",
+        "body": "Only until 30 November 2026 for parcels up to 1 kg, with no liability coverage.",
+        "snippet": "Only until 30 November 2026 for parcels up to 1 kg, with no liability coverage."
+      }
+    ],
+    "news03": [
+      {
+        "url": "https://verkehr.example/alt",
+        "title": "Berlin – Bridge closure",
+        "body": "Published 15.12.2026 08:00: The bridge is closed with immediate effect.",
+        "snippet": "Published 15.12.2026 08:00: The bridge is closed with immediate effect."
+      },
+      {
+        "url": "https://verkehr.example/update",
+        "title": "Berlin – Bridge open again",
+        "body": "17.12.2026, 18:00: The transport authority reports that the bridge has been open since 17:30. The notice from 15 December is out of date.",
+        "snippet": "17.12.2026, 18:00: The transport authority reports that the bridge has been open since 17:30. The…"
+      },
+      {
+        "url": "https://amt.example/service",
+        "title": "Brandenburg – Citizens' service offices",
+        "body": "18.12.2026, 09:00: The district administration reports that ID cards cannot be collected in Beispielkreis on 18 December from 11 until 16 due to maintenance. Other services remain available.",
+        "snippet": "18.12.2026, 09:00: The district administration reports that in Beispielkreis on 18 December…"
+      }
+    ],
+    "web00": [
+      {
+        "url": "https://quelle-3.example/web00",
+        "title": "LinkedIn Help",
+        "body": "Regular posts can contain up to 3000 characters; separate rules apply to articles.",
+        "snippet": "Regular posts can contain up to 3000 characters; separate rules apply to articles."
+      },
+      {
+        "url": "https://quelle-1.example/web00",
+        "title": "Bluesky Protocol",
+        "body": "Posts can contain up to 300 grapheme clusters, with a separate limit of 3000 UTF-8 bytes.",
+        "snippet": "Posts can contain up to 300 grapheme clusters, with a separate limit of 3000 UTF-8 bytes."
+      },
+      {
+        "url": "https://quelle-2.example/web00",
+        "title": "Mastodon Instance Info",
+        "body": "The default is 500 characters. The server reports its own max_characters; links count as a fixed number of characters.",
+        "snippet": "The default is 500 characters. The server reports its own max_characters; links count…"
+      }
+    ],
+    "web01": [
+      {
+        "url": "https://quelle-1.example/web01",
+        "title": "Media Authorities’ Guidelines",
+        "body": "Compensation, including a product in exchange for a post, indicates that the content is advertising. The disclosure must be visible from the outset and unambiguous.",
+        "snippet": "Compensation, including a product in exchange for a post, indicates that the content is advertising. The disclosure…"
+      },
+      {
+        "url": "https://quelle-3.example/web01",
+        "title": "Influencer Forum",
+        "body": "A user claims without evidence that gifts are always free.",
+        "snippet": "A user claims without evidence that gifts are always free."
+      },
+      {
+        "url": "https://quelle-2.example/web01",
+        "title": "Consumer advice",
+        "body": "Even free products can constitute compensation. In the absence of an agreement, it depends on the circumstances and the commercial purpose.",
+        "snippet": "Even free products can constitute compensation. In the absence of an agreement, it depends on the circumstances and…"
+      }
+    ],
+    "web02": [
+      {
+        "url": "https://quelle-1.example/web02",
+        "title": "Instagram Help",
+        "body": "Use the disclosure feature to label realistic-looking digitally generated videos. These should be distinguished from obviously cartoon worlds.",
+        "snippet": "Use the disclosure feature to label realistic-looking digitally generated videos.…"
+      },
+      {
+        "url": "https://quelle-3.example/web02",
+        "title": "Archive 2021",
+        "body": "This guide does not yet contain any rules on AI.",
+        "snippet": "This guide does not yet contain any rules on AI."
+      },
+      {
+        "url": "https://quelle-2.example/web02",
+        "title": "YouTube Studio",
+        "body": "Disclose realistic synthetic scenes or altered statements by real people. Color correction alone is not enough.",
+        "snippet": "Disclose realistic synthetic scenes or altered statements by real people.…"
+      }
+    ],
+    "web03": [
+      {
+        "url": "https://quelle-2.example/web03",
+        "title": "Rules of procedure",
+        "body": "If a petition receives 30000 signatures within six weeks, a public hearing is generally held. Exceptions are possible; there is no unconditional right to a hearing.",
+        "snippet": "If a petition receives 30000 signatures within six weeks, a public hearing is generally held.…"
+      },
+      {
+        "url": "https://quelle-3.example/web03",
+        "title": "Archive 2018",
+        "body": "Previous quorum: 50000 votes.",
+        "snippet": "Previous quorum: 50000 votes."
+      },
+      {
+        "url": "https://quelle-1.example/web03",
+        "title": "Parliamentary portal",
+        "body": "Submit public petitions using the form. Registration is required, and petitions are reviewed before publication.",
+        "snippet": "Submit public petitions using the form. Registration is required,…"
+      }
+    ],
+    "web04": [
+      {
+        "url": "https://quelle-2.example/web04",
+        "title": "Association decision",
+        "body": "Starting in January 2027, the trial fare will rise to 66,80 euros per month.",
+        "snippet": "Starting in January 2027, the trial fare will rise to 66,80 euros per month."
+      },
+      {
+        "url": "https://quelle-3.example/web04",
+        "title": "2024 archive",
+        "body": "Previous price: 49 euros.",
+        "snippet": "Previous price: 49 euros."
+      },
+      {
+        "url": "https://quelle-1.example/web04",
+        "title": "Rail fare sheet",
+        "body": "In December 2026, the subscription costs 63 euros per month. Cancel by the 10th, inclusive, for cancellation to take effect at the end of the month.",
+        "snippet": "In December 2026, the subscription costs 63 euros per month. Cancel by the 10th, inclusive…"
+      }
+    ],
+    "web06": [
+      {
+        "url": "https://quelle-1.example/web06",
+        "title": "Deposit Supervision",
+        "body": "Instant-access savings deposits are generally protected by law up to 100000 EUR per customer per bank. Withdrawals are paid into the linked account.",
+        "snippet": "Instant-access savings deposits are generally protected by law up to 100000 EUR per customer per bank.…"
+      },
+      {
+        "url": "https://quelle-3.example/web06",
+        "title": "Advertisement",
+        "body": "The fund provider advertises daily access but makes no mention of a guarantee.",
+        "snippet": "The fund provider advertises daily access but makes no mention of a guarantee."
+      },
+      {
+        "url": "https://quelle-2.example/web06",
+        "title": "Consumer Advice Center",
+        "body": "Money market funds are not protected deposits. Holding fund assets separately does not protect against market losses. Selling and settling the transaction takes time.",
+        "snippet": "Money market funds are not protected deposits. Holding fund assets separately does not protect against…"
+      }
+    ],
+    "web07": [
+      {
+        "url": "https://quelle-2.example/web07",
+        "title": "Consumer Assistance",
+        "body": "Berlin Madrid around 1850 km. A refund when departure is delayed by five hours or more and the passenger chooses not to travel is distinct from compensation and care.",
+        "snippet": "Berlin Madrid around 1850 km. A refund when departure is delayed by five hours or more and…"
+      },
+      {
+        "url": "https://quelle-3.example/web07",
+        "title": "Undated blog",
+        "body": "All flights would qualify for a flat rate of 600 EUR in compensation.",
+        "snippet": "All flights would qualify for a flat rate of 600 EUR in compensation."
+      },
+      {
+        "url": "https://quelle-1.example/web07",
+        "title": "EU air passenger rights",
+        "body": "For flights within the EU over 1500 km, compensation is generally 400 EUR if arrival is delayed by at least three hours. Extraordinary circumstances may rule out compensation.",
+        "snippet": "For flights within the EU over 1500 km, compensation is generally 400 EUR if arrival is delayed by at least three hours…"
+      }
+    ],
+    "web08": [
+      {
+        "url": "https://quelle-1.example/web08",
+        "title": "Annual statistical release",
+        "body": "Germany's average consumer price index for 2025 was up 2,2 percent compared with 2024.",
+        "snippet": "Germany's average consumer price index for 2025 was up 2,2 percent compared with 2024."
+      },
+      {
+        "url": "https://quelle-3.example/web08",
+        "title": "Archive",
+        "body": "The flash estimate is preliminary and has been superseded by the monthly release.",
+        "snippet": "The flash estimate is preliminary and has been superseded by the monthly release."
+      },
+      {
+        "url": "https://quelle-2.example/web08",
+        "title": "Statistics Monthly Release",
+        "body": "December 2025 CPI up 1,8 percent compared with December 2024. Not compared with November.",
+        "snippet": "December 2025 CPI up 1,8 percent compared with December 2024. Not compared with November."
+      }
+    ],
+    "web09": [
+      {
+        "url": "https://quelle-1.example/web09",
+        "title": "Network Agency Test Statistics",
+        "body": "In 2025, renewables accounted for 58 percent of public net electricity generation. Industry’s own consumption is not included.",
+        "snippet": "In 2025, renewables accounted for 58 percent of public net electricity generation. Own consumption of the…"
+      },
+      {
+        "url": "https://quelle-3.example/web09",
+        "title": "Advertising",
+        "body": "Under the green electricity tariff, 100 percent of the electricity comes from renewable sources.",
+        "snippet": "Under the green electricity tariff, 100 percent of the electricity comes from renewable sources."
+      },
+      {
+        "url": "https://quelle-2.example/web09",
+        "title": "Ministry Test Statistics",
+        "body": "In 2025, renewables account for 55 percent of gross electricity consumption. The consumption figure also takes the trade balance into account.",
+        "snippet": "In 2025, renewables account for 55 percent of gross electricity consumption. The consumption figure also takes into account the…"
+      }
+    ],
+    "web10": [
+      {
+        "url": "https://quelle-2.example/web10",
+        "title": "Consumer Advice Center",
+        "body": "Block the SIM, notify the payment provider immediately, check transactions, and report the theft with the IMEI.",
+        "snippet": "Block the SIM, notify the payment provider immediately, check transactions, and report the theft with the IMEI…"
+      },
+      {
+        "url": "https://quelle-3.example/web10",
+        "title": "Forum",
+        "body": "Wait for whoever finds it instead of locking it, with no security justification.",
+        "snippet": "Wait for whoever finds it instead of locking it, with no security justification."
+      },
+      {
+        "url": "https://quelle-1.example/web10",
+        "title": "BSI Immediate Actions",
+        "body": "Lock the device using a trusted second device and erase it if necessary. Revoke sessions and secure key accounts.",
+        "snippet": "Lock the device using a trusted second device and erase it if necessary. Sessions…"
+      }
+    ],
+    "web11": [
+      {
+        "url": "https://quelle-1.example/web11",
+        "title": "Headscale Documentation",
+        "body": "The control server distributes the network map, keys, and policies. It does not forward ordinary user traffic itself.",
+        "snippet": "The control server distributes the network map, keys, and policies. It does not itself forward ordinary…"
+      },
+      {
+        "url": "https://quelle-2.example/web11",
+        "title": "Tailscale DERP",
+        "body": "Relays forward encrypted packets when no direct connection is available. Existing direct paths can continue to work if the keys remain valid and the endpoints are unchanged.",
+        "snippet": "Relays forward encrypted packets when no direct connection is available. Existing…"
+      },
+      {
+        "url": "https://quelle-3.example/web11",
+        "title": "Status Note",
+        "body": "New sign-ins and changes require the control plane.",
+        "snippet": "New sign-ins and changes require the control plane."
+      }
+    ],
+    "web12": [
+      {
+        "url": "https://quelle-1.example/web12",
+        "title": "Perplexity Model Card",
+        "body": "Hydra is based on GLM and optimizes research success and time to solution. No M4 Max decoding comparison.",
+        "snippet": "Hydra is based on GLM and optimizes research success and time to solution. No…"
+      },
+      {
+        "url": "https://quelle-3.example/web12",
+        "title": "Forum",
+        "body": "Claim of twice the speed without raw data.",
+        "snippet": "Claim of twice the speed without raw data."
+      },
+      {
+        "url": "https://quelle-2.example/web12",
+        "title": "Independent lab",
+        "body": "A single measurement on a different chip with different quantization, with no GLM baseline run.",
+        "snippet": "A single measurement on a different chip with different quantization, with no GLM baseline run."
+      }
+    ],
+    "web13": [
+      {
+        "url": "https://quelle-1.example/web13",
+        "title": "Release Index Test Status",
+        "body": "Stable: 3.15.1. The last number indicates bug fixes; the minor version used for comparison is 3.14.",
+        "snippet": "Stable: 3.15.1. The last number indicates bug fixes; the minor version used for comparison is 3.14."
+      },
+      {
+        "url": "https://quelle-3.example/web13",
+        "title": "Preview",
+        "body": "3.16 alpha is not a stable release.",
+        "snippet": "3.16 alpha is not a stable release."
+      },
+      {
+        "url": "https://quelle-2.example/web13",
+        "title": "Release notes 3.15",
+        "body": "The test release introduces UTF-8 as the default and explicit lazy imports.",
+        "snippet": "The test release introduces UTF-8 as the default and explicit lazy imports."
+      }
+    ],
+    "web14": [
+      {
+        "url": "https://quelle-3.example/web14",
+        "title": "Apache 2 Section 4",
+        "body": "Include a copy of the license, mark changes, and retain relevant notices and existing NOTICE attributions.",
+        "snippet": "Include a copy of the license, mark changes, and retain relevant notices and existing…"
+      },
+      {
+        "url": "https://quelle-2.example/web14",
+        "title": "Apache 2 Section 3",
+        "body": "Explicit patent license from contributors that terminates upon the filing of certain patent lawsuits.",
+        "snippet": "Explicit patent license from contributors that terminates upon the filing of certain patent lawsuits."
+      },
+      {
+        "url": "https://quelle-1.example/web14",
+        "title": "MIT License excerpt",
+        "body": "Permission to use, copy, modify and distribute. Copyright and permission notice must be included. No explicit patent clause.",
+        "snippet": "Permission to use, copy, modify and distribute. Copyright and permission notice must be…"
+      }
+    ],
+    "web15": [
+      {
+        "url": "https://quelle-2.example/web15",
+        "title": "Security",
+        "body": "Bring your confirmation and a valid government-issued photo ID. Closures may occur at short notice.",
+        "snippet": "Bring your confirmation and a valid government-issued photo ID. Closures at short notice…"
+      },
+      {
+        "url": "https://quelle-1.example/web15",
+        "title": "Visitor Services",
+        "body": "Request a time slot online and provide the names and dates of birth of all guests. A request alone is not a confirmation.",
+        "snippet": "Request a time slot online and provide the names and dates of birth of all guests. A request…"
+      },
+      {
+        "url": "https://quelle-3.example/web15",
+        "title": "Travel Blog 2012",
+        "body": "Drop-in visits without prior registration are recommended.",
+        "snippet": "Drop-in visits without prior registration are recommended."
+      }
+    ],
+    "web16": [
+      {
+        "url": "https://quelle-3.example/web16",
+        "title": "Advertising",
+        "body": "A bottled mineral water supplier cites three liters without specifying the group this applies to.",
+        "snippet": "A bottled mineral water supplier cites three liters without specifying the group this applies to."
+      },
+      {
+        "url": "https://quelle-1.example/web16",
+        "title": "DGE Beverages",
+        "body": "Around 1.5 liters of water or other calorie-free beverages daily for healthy adults, and more in hot weather, for example.",
+        "snippet": "Around 1.5 liters of water or other calorie-free beverages daily for healthy adults,…"
+      },
+      {
+        "url": "https://quelle-2.example/web16",
+        "title": "Professional society",
+        "body": "Total water includes water from beverages and food as well as metabolic water. Reference values vary depending on conditions.",
+        "snippet": "Total water includes water from beverages and food as well as metabolic water. Reference values vary depending on…"
+      }
+    ],
+    "web17": [
+      {
+        "url": "https://quelle-2.example/web17",
+        "title": "EU Cyber Resilience",
+        "body": "Key obligations apply from December 2027. The support period is generally at least five years, with exceptions where a shorter period of use is expected.",
+        "snippet": "Key obligations apply from December 2027. The support period is generally at least…"
+      },
+      {
+        "url": "https://quelle-3.example/web17",
+        "title": "Press commentary",
+        "body": "The headline claims a blanket obligation for all devices since 2025.",
+        "snippet": "The headline claims a blanket obligation for all devices since 2025."
+      },
+      {
+        "url": "https://quelle-1.example/web17",
+        "title": "EU Ecodesign",
+        "body": "Since 20 June 2025, specific requirements have applied to smartphones and slate tablets, including operating system updates after the devices are no longer placed on the market.",
+        "snippet": "Since 20 June 2025, specific requirements have applied to smartphones and slate tablets,…"
+      }
+    ],
+    "preis01": [
+      {
+        "url": "https://quelle-3.example/preis01",
+        "title": "Retailer C",
+        "body": "MZ-V9P2T0BW new, 140 plus 4 EUR Berlin. Delivery date unknown, out of stock.",
+        "snippet": "MZ-V9P2T0BW new, 140 plus 4 EUR Berlin. Delivery date unknown, out of stock."
+      },
+      {
+        "url": "https://quelle-4.example/preis01",
+        "title": "Marketplace Seller A",
+        "body": "990 PRO with heatsink, 129 EUR.",
+        "snippet": "990 PRO with heatsink, 129 EUR."
+      },
+      {
+        "url": "https://quelle-2.example/preis01",
+        "title": "Seller B",
+        "body": "990 PRO 2 TB MZ-V9P2T0BW, new, without heatsink, in stock, 154 EUR with free shipping to Berlin.",
+        "snippet": "990 PRO 2 TB MZ-V9P2T0BW, new, without heatsink, in stock, 154 EUR with free shipping to Berlin."
+      },
+      {
+        "url": "https://quelle-1.example/preis01",
+        "title": "Seller A",
+        "body": "MZ-V9P2T0BW 990 PRO 2 TB without heatsink, new, in stock. 149 EUR plus 6 EUR for shipping to Berlin.",
+        "snippet": "MZ-V9P2T0BW 990 PRO 2 TB without heatsink, new, in stock. 149 EUR plus 6 EUR for shipping to Berlin."
+      }
+    ],
+    "preis02": [
+      {
+        "url": "https://quelle-2.example/preis02",
+        "title": "Seller A",
+        "body": "New, 256 GB, no contract, 889 plus 5 EUR shipping, available immediately.",
+        "snippet": "New, 256 GB, no contract, 889 plus 5 EUR shipping, available immediately."
+      },
+      {
+        "url": "https://quelle-4.example/preis02",
+        "title": "Outlet",
+        "body": "Refurbished, 699 EUR.",
+        "snippet": "Refurbished, 699 EUR."
+      },
+      {
+        "url": "https://quelle-1.example/preis02",
+        "title": "Manufacturer",
+        "body": "New iPhone 17 256 GB without a contract, 949 EUR, free shipping.",
+        "snippet": "New iPhone 17 256 GB without a contract, 949 EUR, free shipping."
+      },
+      {
+        "url": "https://quelle-3.example/preis02",
+        "title": "Seller B",
+        "body": "New 256 GB without a contract, 899 EUR with free delivery, 799 only with a trade-in.",
+        "snippet": "New 256 GB without a contract, 899 EUR with free delivery, 799 only with a trade-in."
+      }
+    ],
+    "preis03": [
+      {
+        "url": "https://quelle-3.example/preis03",
+        "title": "Comparison site",
+        "body": "25-cent offer only for postal code 80331.",
+        "snippet": "25-cent offer only for postal code 80331."
+      },
+      {
+        "url": "https://quelle-2.example/preis03",
+        "title": "South Plan",
+        "body": "10115, including tax: 8 EUR per month, 32 cents per kWh, no bonus. Prices fixed for two years.",
+        "snippet": "10115, including tax: 8 EUR per month, 32 cents per kWh, no bonus. Prices fixed for two years."
+      },
+      {
+        "url": "https://quelle-1.example/preis03",
+        "title": "North Plan",
+        "body": "10115, including tax: base charge of 12 EUR per month, 30 cents per kWh, and a one-time bonus of 100 EUR after 12 months. One-year price guarantee.",
+        "snippet": "10115 including tax: base charge 12 EUR per month, 30 cents per kWh, one-time bonus of 100 EUR after 12…"
+      }
+    ],
+    "preis04": [
+      {
+        "url": "https://quelle-3.example/preis04",
+        "title": "Tax note",
+        "body": "The German standard tax rate in the test is 19 percent.",
+        "snippet": "The German standard tax rate in the test is 19 percent."
+      },
+      {
+        "url": "https://quelle-1.example/preis04",
+        "title": "Microsoft test price list",
+        "body": "Business Basic with Teams: 6 EUR per user per month excluding tax with an annual commitment; without Teams: 4,50 EUR.",
+        "snippet": "Business Basic with Teams: 6 EUR per user per month excluding tax with an annual commitment; without Teams…"
+      },
+      {
+        "url": "https://quelle-2.example/preis04",
+        "title": "Google test price list",
+        "body": "Business Starter: 7 EUR per user per month excluding tax with an annual commitment. 3 EUR for new customers during two promotional months only.",
+        "snippet": "Business Starter: 7 EUR per user per month excluding tax with an annual commitment. 3 EUR only during two…"
+      }
+    ],
+    "preis06": [
+      {
+        "url": "https://quelle-1.example/preis06",
+        "title": "NAS A Offer",
+        "body": "WD80EFPX 8 TB CMR 175 EUR each, shipping 6 EUR per order, 3-year warranty.",
+        "snippet": "WD80EFPX 8 TB CMR 175 EUR each, shipping 6 EUR per order, 3-year warranty."
+      },
+      {
+        "url": "https://quelle-2.example/preis06",
+        "title": "NAS B Offer",
+        "body": "ST8000VN004 8 TB CMR 179 EUR each, free shipping, 3-year warranty.",
+        "snippet": "ST8000VN004 8 TB CMR 179 EUR each, free shipping, 3-year warranty."
+      },
+      {
+        "url": "https://quelle-3.example/preis06",
+        "title": "RAID Manual",
+        "body": "When two identical drives are mirrored, the nominal usable capacity is that of one drive. RAID is no substitute for a backup.",
+        "snippet": "When two identical drives are mirrored, the nominal usable capacity is that of one drive. RAID…"
+      }
+    ],
+    "news01": [
+      {
+        "url": "https://quelle-1.example/news01",
+        "title": "Parliament",
+        "body": "18.12. reported at 09:00, committee votes in favor of the education fund at 08:00, plenary vote pending.",
+        "snippet": "18.12. reported at 09:00, committee votes in favor of the education fund at 08:00, plenary vote pending."
+      },
+      {
+        "url": "https://quelle-3.example/news01",
+        "title": "Society",
+        "body": "Published on 18.12. at 07:00, emergency shelters made 120 additional places available on 17.12. at 20:00.",
+        "snippet": "Published on 18.12. at 07:00, emergency shelters on 17.12. at 20:00 made available an additional…"
+      },
+      {
+        "url": "https://quelle-4.example/news01",
+        "title": "Archive",
+        "body": "Sports festival canceled on 16.12. at 18:00.",
+        "snippet": "Sports festival canceled on 16.12. at 18:00."
+      },
+      {
+        "url": "https://quelle-2.example/news01",
+        "title": "Business News Service",
+        "body": "Reported on 17.12. at 18:00, an agreement was reached at 16:00 in the test wage dispute. Members must approve it.",
+        "snippet": "Reported on 17.12. at 18:00, an agreement was reached at 16:00 in the test wage dispute. Members must approve it."
+      }
+    ],
+    "news02": [
+      {
+        "url": "https://quelle-1.example/news02",
+        "title": "Model Team North",
+        "body": "On 12.12.2026 we will release Atlas Mini 8B, with open weights, 6 GB Q4, and a non-commercial license.",
+        "snippet": "On 12.12.2026 we will release Atlas Mini 8B, with open weights, 6 GB Q4, and a non…"
+      },
+      {
+        "url": "https://quelle-3.example/news02",
+        "title": "Rumor Blog",
+        "body": "Unconfirmed launch of a 400B model next week.",
+        "snippet": "Unconfirmed launch of a 400B model next week."
+      },
+      {
+        "url": "https://quelle-2.example/news02",
+        "title": "Modellteam Süd",
+        "body": "On 16.12.2026, Birke 32B was released under Apache 2.0 with Metal support, 20 GB at Q4.",
+        "snippet": "On 16.12.2026, Birke 32B was released under Apache 2.0 with Metal support, 20 GB at Q4."
+      }
+    ],
+    "news04": [
+      {
+        "url": "https://quelle-3.example/news04",
+        "title": "Association",
+        "body": "18.12.2026 Training recommended, no deadline this year.",
+        "snippet": "18.12.2026 Training recommended, no deadline this year."
+      },
+      {
+        "url": "https://quelle-1.example/news04",
+        "title": "Commission",
+        "body": "On 16.12.2026, a proposal for standardized SME forms was submitted, with no binding requirement.",
+        "snippet": "On 16.12.2026, a proposal for standardized SME forms was submitted, with no binding requirement."
+      },
+      {
+        "url": "https://quelle-2.example/news04",
+        "title": "Council",
+        "body": "17.12.2026 final approval of the trial regulation on electronic customs documents. Applies only from July 2028.",
+        "snippet": "17.12.2026 final approval of the trial regulation on electronic customs documents. Applies…"
+      }
+    ],
+    "news05": [
+      {
+        "url": "https://quelle-2.example/news05",
+        "title": "Tech Asia",
+        "body": "18.12. at 09:00, according to Agentur X report No. 42: New plant in Osaka begins production.",
+        "snippet": "18.12. at 09:00, according to Agentur X report No. 42: New plant in Osaka begins production."
+      },
+      {
+        "url": "https://quelle-3.example/news05",
+        "title": "Institut Kanada",
+        "body": "17.12. at 23:00 CET: In-house test chip with an open architecture unveiled.",
+        "snippet": "17.12. at 23:00 CET: In-house test chip with an open architecture unveiled."
+      },
+      {
+        "url": "https://quelle-1.example/news05",
+        "title": "Tech Europa",
+        "body": "18.12. at 08:00, source: Agentur X report 42. Chip plant in Osaka opened on 17.12. at 21:00 CET.",
+        "snippet": "18.12. at 08:00, source: Agentur X report 42. Chip plant in Osaka on 17.12. at 21:00 CET…"
+      },
+      {
+        "url": "https://quelle-4.example/news05",
+        "title": "Archive",
+        "body": "16.12. 02:00 CET Network outage resolved.",
+        "snippet": "16.12. 02:00 CET Network outage resolved."
+      }
+    ],
+    "news06": [
+      {
+        "url": "https://quelle-1.example/news06",
+        "title": "Stock Market Test Data",
+        "body": "17.12.2026 17:30 CET The DAX closed at 25000 points, up from 24750 the previous day. No closing price yet for 18.12.",
+        "snippet": "17.12.2026 17:30 CET The DAX closed at 25000 points, up from 24750 the previous day. For 18.12., still no…"
+      },
+      {
+        "url": "https://quelle-2.example/news06",
+        "title": "Foreign Exchange Test Data",
+        "body": "17.12.2026 16:00 CET EUR/USD at 1,16, up from 1,15 the previous day.",
+        "snippet": "17.12.2026 16:00 CET EUR/USD at 1,16, up from 1,15 the previous day."
+      },
+      {
+        "url": "https://quelle-3.example/news06",
+        "title": "ECB Test Statement",
+        "body": "17.12.2026 14:15 CET Interest rates unchanged. No confirmed link to the day's market prices.",
+        "snippet": "17.12.2026 14:15 CET Interest rates unchanged. No confirmed link to the day's market prices."
+      }
+    ],
+    "deep01": [
+      {
+        "url": "https://quelle-3.example/deep01",
+        "title": "Exceptions",
+        "body": "Disproportionate burden requires a specific assessment and documentation; it is not a blanket exemption.",
+        "snippet": "Disproportionate burden requires a specific assessment and documentation; no…"
+      },
+      {
+        "url": "https://quelle-2.example/deep01",
+        "title": "Authority",
+        "body": "Provide accessibility information. Make checkout, identification, and payment accessible, and document testing.",
+        "snippet": "Provide accessibility information. Checkout, identification, and payment…"
+      },
+      {
+        "url": "https://quelle-4.example/deep01",
+        "title": "Forum",
+        "body": "All small shops are supposedly exempt; no legal source is cited.",
+        "snippet": "All small shops are supposedly exempt; no legal source is cited."
+      },
+      {
+        "url": "https://quelle-1.example/deep01",
+        "title": "Law",
+        "body": "Since 28.06.2025, covered B2C e-commerce services must be accessible. Microenterprises with fewer than ten employees and below the financial threshold may be exempt.",
+        "snippet": "Since 28.06.2025, covered B2C e-commerce services must be accessible…"
+      }
+    ],
+    "deep02": [
+      {
+        "url": "https://quelle-1.example/deep02",
+        "title": "Tax Administration",
+        "body": "Since 2025, businesses have generally been required to receive structured invoices in German B2B transactions. A plain PDF is not a structured e-invoice.",
+        "snippet": "Since 2025, businesses have generally been required to receive structured invoices in German B2B transactions. A plain PDF is…"
+      },
+      {
+        "url": "https://quelle-2.example/deep02",
+        "title": "Transition",
+        "body": "The general transition period runs until the end of 2026. For businesses with prior-year revenue of up to 800000 EUR, it runs until the end of 2027. Generally mandatory from 2028; check for exceptions.",
+        "snippet": "The general transition period runs until the end of 2026. For businesses with prior-year revenue of up to 800000 EUR, it runs until the end of 2027.…"
+      },
+      {
+        "url": "https://quelle-3.example/deep02",
+        "title": "Practical Guide",
+        "body": "Check receipt, validation, archiving of the structured original, and test sending separately.",
+        "snippet": "Check receipt, validation, archiving of the structured original, and test sending separately…"
+      },
+      {
+        "url": "https://quelle-4.example/deep02",
+        "title": "Customer note",
+        "body": "Previous year's revenue unknown.",
+        "snippet": "Previous year's revenue unknown."
+      }
+    ],
+    "deep03": [
+      {
+        "url": "https://quelle-3.example/deep03",
+        "title": "Installer",
+        "body": "Installation: heat pump 28000 EUR, gas 14000. Maintenance not included.",
+        "snippet": "Installation: heat pump 28000 EUR, gas 14000. Maintenance not included."
+      },
+      {
+        "url": "https://quelle-2.example/deep03",
+        "title": "Energy consulting",
+        "body": "Gas efficiency is 90 percent. The heat pump's seasonal performance factor ranges from 2,5 to 4,0 depending on supply temperature and insulation.",
+        "snippet": "Gas efficiency is 90 percent. The heat pump's seasonal performance factor ranges from 2,5 to 4,0 depending on supply temperature…"
+      },
+      {
+        "url": "https://quelle-1.example/deep03",
+        "title": "Rates in the test region",
+        "body": "Heat pump electricity costs 28 cents per kWh, gas 11 cents; fixed costs are 120 and 180 EUR per year, respectively.",
+        "snippet": "Heat pump electricity costs 28 cents per kWh, gas 11 cents; fixed costs are 120 and 180 EUR per year, respectively."
+      },
+      {
+        "url": "https://quelle-4.example/deep03",
+        "title": "Funding agency",
+        "body": "In the trial, 30 percent of up to 25000 EUR in eligible costs; approval is still pending.",
+        "snippet": "In the trial, 30 percent of up to 25000 EUR in eligible costs; approval is still pending."
+      }
+    ],
+    "deep04": [
+      {
+        "url": "https://quelle-1.example/deep04",
+        "title": "Security authority",
+        "body": "Use unique passwords with a password manager and a second factor. Test emergency access before migrating.",
+        "snippet": "Use unique passwords with a password manager and a second factor. Emergency access before migration…"
+      },
+      {
+        "url": "https://quelle-2.example/deep04",
+        "title": "Standards document",
+        "body": "Passkeys tie sign-in to the domain and reduce phishing. Not all services support them.",
+        "snippet": "Passkeys tie sign-in to the domain and reduce phishing. Not all services…"
+      },
+      {
+        "url": "https://quelle-3.example/deep04",
+        "title": "Law firm",
+        "body": "Two partners, six employees, no personal devices allowed. Only half of the services support passkeys.",
+        "snippet": "Two partners, six employees, no personal devices allowed. Only half of the services…"
+      },
+      {
+        "url": "https://quelle-4.example/deep04",
+        "title": "Manufacturer",
+        "body": "Syncing is tied to the platform account. Device-bound keys need a backup.",
+        "snippet": "Syncing is tied to the platform account. Device-bound keys need…"
+      }
+    ],
+    "deep05": [
+      {
+        "url": "https://quelle-4.example/deep05",
+        "title": "Association",
+        "body": "Also processes health data. Data minimization and access permissions are still unresolved.",
+        "snippet": "Also processes health data. Data minimization and access permissions are still unresolved."
+      },
+      {
+        "url": "https://quelle-2.example/deep05",
+        "title": "Provider",
+        "body": "EU data center, support also provided from the USA, list of subcontractors available on request.",
+        "snippet": "EU data center, support also provided from the USA, list of subcontractors available on request."
+      },
+      {
+        "url": "https://quelle-3.example/deep05",
+        "title": "Transfer register",
+        "body": "The specific provider’s certification has not been demonstrated. Review alternatives and safeguards.",
+        "snippet": "The specific provider’s certification has not been demonstrated. Alternatives and…"
+      },
+      {
+        "url": "https://quelle-1.example/deep05",
+        "title": "Oversight",
+        "body": "Storing data in the EU does not by itself rule out access from third countries. Review the data processing arrangements and the legal basis.",
+        "snippet": "Storing data in the EU does not by itself rule out access from third countries.…"
+      }
+    ],
+    "deep06": [
+      {
+        "url": "https://quelle-2.example/deep06",
+        "title": "Study B synthetic",
+        "body": "80 experienced developers in a controlled crossover study, task completion time up 15 percent, small projects.",
+        "snippet": "80 experienced developers in a controlled crossover study, task completion time up 15 percent,…"
+      },
+      {
+        "url": "https://quelle-1.example/deep06",
+        "title": "Study A synthetic",
+        "body": "Randomized study with 240 support staff, cases per hour up 12 percent, only four weeks.",
+        "snippet": "Randomized study with 240 support staff, cases per hour up 12 percent, only four weeks."
+      },
+      {
+        "url": "https://quelle-3.example/deep06",
+        "title": "Study C synthetic",
+        "body": "Observational study with 500 caseworkers, self-reported time savings of 20 percent, voluntary participation.",
+        "snippet": "Observational study with 500 caseworkers, self-reported time savings of 20 percent,…"
+      },
+      {
+        "url": "https://quelle-4.example/deep06",
+        "title": "Comment",
+        "body": "The studies are fictional and provide no evidence of real productivity gains.",
+        "snippet": "The studies are fictional and provide no evidence of real productivity gains."
+      }
+    ],
+    "deep07": [
+      {
+        "url": "https://quelle-3.example/deep07",
+        "title": "Households",
+        "body": "Food accounts for 40 percent of basket A and 10 percent of basket B. Other expenses make up the rest.",
+        "snippet": "Food accounts for 40 percent of basket A and 10 percent of basket B. Other expenses make up the rest."
+      },
+      {
+        "url": "https://quelle-4.example/deep07",
+        "title": "Methodology",
+        "body": "Individual spending shares differ from the official average weights.",
+        "snippet": "Individual spending shares differ from the official average weights."
+      },
+      {
+        "url": "https://quelle-2.example/deep07",
+        "title": "Price series",
+        "body": "Food up 6 percent, other spending up 1 percent.",
+        "snippet": "Food up 6 percent, other spending up 1 percent."
+      },
+      {
+        "url": "https://quelle-1.example/deep07",
+        "title": "December test statistic",
+        "body": "VPI up 2,2 percent, HVPI up 2,5 percent compared with the same month a year earlier. Coverage and weights differ; HVPI is used for EU comparisons.",
+        "snippet": "VPI up 2,2 percent, HVPI up 2,5 percent compared with the same month a year earlier. Different…"
+      }
+    ],
+    "deep08": [
+      {
+        "url": "https://quelle-1.example/deep08",
+        "title": "Operations",
+        "body": "In-house operation: a one-time cost of 12000 EUR, plus 800 per month for operations, staff, and electricity. Planning horizon: 24 months.",
+        "snippet": "In-house operation: a one-time cost of 12000 EUR, plus 800 per month for operations, staff, and electricity. Planning…"
+      },
+      {
+        "url": "https://quelle-3.example/deep08",
+        "title": "Customer",
+        "body": "40 users today, with room to grow to 70. Confidential customer data only with documented approval.",
+        "snippet": "40 users today, with room to grow to 70. Confidential customer data only with documented…"
+      },
+      {
+        "url": "https://quelle-2.example/deep08",
+        "title": "Provider",
+        "body": "External: 30 EUR per person per month, no setup. Without an additional agreement, data may be stored outside the EU.",
+        "snippet": "External: 30 EUR per person per month, no setup. Without an additional agreement, data storage…"
+      },
+      {
+        "url": "https://quelle-4.example/deep08",
+        "title": "Pilot",
+        "body": "Internal search: 82 percent correct supporting sources; external search: 88 percent on just 50 questions. Permission filters were not tested.",
+        "snippet": "Internal search: 82 percent correct supporting sources; external search: 88 percent on just 50 questions. No…"
+      }
+    ]
+  },
+  "version": "preview-v2"
+}

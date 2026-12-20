@@ -118,7 +118,9 @@ async def automation(ask):
 async def run(args):
     key = os.getenv("DAYJOB_API_KEY")
     headers = {"Authorization": "Bearer " + key} if key else {}
-    async with httpx.AsyncClient(headers=headers, timeout=300) as client:
+    async with httpx.AsyncClient(
+        headers=headers, timeout=httpx.Timeout(30.0, read=None)
+    ) as client:
 
         async def ask(prompt):
             if not args.model:

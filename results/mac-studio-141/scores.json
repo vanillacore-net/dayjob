@@ -1,0 +1,526 @@
+{
+  "version": "utility-2.0-draft1",
+  "dataset": "316bdd48fcfdf29a31d52e462c1be0b7d75e41b2d2d4952301cf654d38ecf6db",
+  "language": "de",
+  "scope": "Mac Studio, December 2026 · historical DE101 + bilingual 40 · one observation per task",
+  "basis": "Retrospective scenario: local candidate inference, frozen sources, EUR 0 marginal usage, full operator control assumed, not audited. External grading excluded. No paired reasoning runs.",
+  "selected": "B",
+  "weights": {
+    "A": [
+      70,
+      15,
+      5,
+      10
+    ],
+    "B": [
+      60,
+      15,
+      10,
+      15
+    ],
+    "C": [
+      50,
+      15,
+      15,
+      20
+    ]
+  },
+  "reference_seconds": [
+    15,
+    30,
+    120
+  ],
+  "reference_eur": [
+    0.02,
+    0.1,
+    0.5
+  ],
+  "results": [
+    {
+      "model": "muse-glimmer-1.5-30b",
+      "effort": "low",
+      "score": 71.7,
+      "profile": "df2-7",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 76.76,
+        "performance": 55.33,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 71.7,
+        "B": 71.7,
+        "C": 71.7
+      },
+      "tiers": {
+        "1": {
+          "quality": 78.1,
+          "performance": 43.57,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 71.62,
+          "B": 71.62,
+          "C": 71.62
+        },
+        "2": {
+          "quality": 76.03,
+          "performance": 55.16,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 71.01,
+          "B": 71.01,
+          "C": 71.01
+        },
+        "3": {
+          "quality": 76.16,
+          "performance": 67.26,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 72.46,
+          "B": 72.46,
+          "C": 72.46
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 5734.33,
+      "eur": 0,
+      "legacy_quality": 76.85
+    },
+    {
+      "model": "hy4-flash-sq64",
+      "effort": "high",
+      "score": 65.94,
+      "profile": "dfly2",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 74.27,
+        "performance": 24.58,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 65.94,
+        "B": 65.94,
+        "C": 65.94
+      },
+      "tiers": {
+        "1": {
+          "quality": 77.56,
+          "performance": 19.42,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 68.24,
+          "B": 68.24,
+          "C": 68.24
+        },
+        "2": {
+          "quality": 72.01,
+          "performance": 29.77,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 64.55,
+          "B": 64.55,
+          "C": 64.55
+        },
+        "3": {
+          "quality": 73.26,
+          "performance": 24.55,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 65.04,
+          "B": 65.04,
+          "C": 65.04
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 29604.91,
+      "eur": 0,
+      "legacy_quality": 73.57
+    },
+    {
+      "model": "qwen3.8-flash-next",
+      "effort": "low",
+      "score": 64.52,
+      "profile": "ub1024",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 69.96,
+        "performance": 47.85,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 64.52,
+        "B": 64.52,
+        "C": 64.52
+      },
+      "tiers": {
+        "1": {
+          "quality": 75.42,
+          "performance": 38.6,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 68.5,
+          "B": 68.5,
+          "C": 68.5
+        },
+        "2": {
+          "quality": 67.32,
+          "performance": 51.76,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 62.57,
+          "B": 62.57,
+          "C": 62.57
+        },
+        "3": {
+          "quality": 67.15,
+          "performance": 53.19,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 62.49,
+          "B": 62.49,
+          "C": 62.49
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 8681.28,
+      "eur": 0,
+      "legacy_quality": 69.13
+    },
+    {
+      "model": "qwen3.8-flash-next-ds4",
+      "effort": "low",
+      "score": 64.47,
+      "profile": "exact",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 69.39,
+        "performance": 52.35,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 64.47,
+        "B": 64.47,
+        "C": 64.47
+      },
+      "tiers": {
+        "1": {
+          "quality": 71.61,
+          "performance": 43.06,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 65.5,
+          "B": 65.5,
+          "C": 65.5
+        },
+        "2": {
+          "quality": 67.54,
+          "performance": 55.4,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 63.11,
+          "B": 63.11,
+          "C": 63.11
+        },
+        "3": {
+          "quality": 69.01,
+          "performance": 58.57,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 64.8,
+          "B": 64.8,
+          "C": 64.8
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 7074.27,
+      "eur": 0,
+      "legacy_quality": 69.08
+    },
+    {
+      "model": "hydra-1-flash",
+      "effort": "low",
+      "score": 62.52,
+      "profile": "ub1024",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 67.77,
+        "performance": 47.74,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 62.52,
+        "B": 62.52,
+        "C": 62.52
+      },
+      "tiers": {
+        "1": {
+          "quality": 68.39,
+          "performance": 40.5,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 62.32,
+          "B": 62.32,
+          "C": 62.32
+        },
+        "2": {
+          "quality": 67.05,
+          "performance": 52.23,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 62.36,
+          "B": 62.36,
+          "C": 62.36
+        },
+        "3": {
+          "quality": 67.85,
+          "performance": 50.5,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 62.88,
+          "B": 62.88,
+          "C": 62.88
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 12062.41,
+      "eur": 0,
+      "legacy_quality": 67.72
+    },
+    {
+      "model": "glm-5.3-flash",
+      "effort": "low",
+      "score": 60.71,
+      "profile": "ub512",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 65.97,
+        "performance": 45.86,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 60.71,
+        "B": 60.71,
+        "C": 60.71
+      },
+      "tiers": {
+        "1": {
+          "quality": 63.99,
+          "performance": 38.6,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 58.18,
+          "B": 58.18,
+          "C": 58.18
+        },
+        "2": {
+          "quality": 63.79,
+          "performance": 51.06,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 59.15,
+          "B": 59.15,
+          "C": 59.15
+        },
+        "3": {
+          "quality": 70.12,
+          "performance": 47.93,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 64.79,
+          "B": 64.79,
+          "C": 64.79
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 13401.89,
+      "eur": 0,
+      "legacy_quality": 65.11
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "effort": "low",
+      "score": 60.32,
+      "profile": "mtp-3",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 64.33,
+        "performance": 57.17,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 60.32,
+        "B": 60.32,
+        "C": 60.32
+      },
+      "tiers": {
+        "1": {
+          "quality": 63.39,
+          "performance": 47.83,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 58.52,
+          "B": 58.52,
+          "C": 58.52
+        },
+        "2": {
+          "quality": 64.55,
+          "performance": 55.49,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 60.43,
+          "B": 60.43,
+          "C": 60.43
+        },
+        "3": {
+          "quality": 65.06,
+          "performance": 68.19,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 62.0,
+          "B": 62.0,
+          "C": 62.0
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 6445.0,
+      "eur": 0,
+      "legacy_quality": 64.68
+    },
+    {
+      "model": "deepseek-v4-flash",
+      "effort": "low",
+      "score": 59.0,
+      "profile": "dspark",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 66.24,
+        "performance": 26.29,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 59.0,
+        "B": 59.0,
+        "C": 59.0
+      },
+      "tiers": {
+        "1": {
+          "quality": 71.25,
+          "performance": 21.56,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 62.93,
+          "B": 62.93,
+          "C": 62.93
+        },
+        "2": {
+          "quality": 64.51,
+          "performance": 30.93,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 57.87,
+          "B": 57.87,
+          "C": 57.87
+        },
+        "3": {
+          "quality": 62.97,
+          "performance": 26.38,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 56.19,
+          "B": 56.19,
+          "C": 56.19
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 29527.01,
+      "eur": 0,
+      "legacy_quality": 66.67
+    },
+    {
+      "model": "step-3.7-flash-metal",
+      "effort": "low",
+      "score": 57.08,
+      "profile": "ub1024",
+      "judges": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
+      ],
+      "fixture": "d4d6e5e8f9b9a9f015f18c1bc4540b4210711ff04624a6ba85222c37e9d9ee30",
+      "scores": {
+        "quality": 62.79,
+        "performance": 38.84,
+        "cost": 100,
+        "sovereignty": 100,
+        "A": 57.08,
+        "B": 57.08,
+        "C": 57.08
+      },
+      "tiers": {
+        "1": {
+          "quality": 68.57,
+          "performance": 27.36,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 61.21,
+          "B": 61.21,
+          "C": 61.21
+        },
+        "2": {
+          "quality": 58.53,
+          "performance": 45.29,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 53.87,
+          "B": 53.87,
+          "C": 53.87
+        },
+        "3": {
+          "quality": 61.28,
+          "performance": 43.86,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 56.16,
+          "B": 56.16,
+          "C": 56.16
+        }
+      },
+      "reasoning": null,
+      "attempts": 141,
+      "seconds": 13948.88,
+      "eur": 0,
+      "legacy_quality": 61.19
+    }
+  ]
+}
