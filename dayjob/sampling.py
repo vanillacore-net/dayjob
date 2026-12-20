@@ -10,6 +10,26 @@ def sampling(args, effort):
             "profile": profile,
             "temperature": args.temperature if args.temperature is not None else 0,
         }
+    if profile == "qwen4-35b-a3b":
+        from .recipes import recipe
+
+        if args.adapter != "strata" or args.temperature is not None or args.repeats < 3:
+            raise ValueError(
+                "Qwen4 requires --adapter strata, three or more repeats and no override"
+            )
+        vendor = recipe("qwen4", args.model)
+        if effort not in vendor["levels"]:
+            raise ValueError("Qwen4 supports off, low, high and xhigh")
+        params = vendor["levels"][effort]
+        opts = params.pop("chat_template_kwargs")
+        params["repetition_penalty"] = params.pop("repeat_penalty")
+        return dict(
+            profile=profile,
+            source=vendor["source"],
+            temperature=params.pop("temperature"),
+            sampling=params,
+            preserve_thinking=opts["preserve_thinking"],
+        )
     if (
         profile != "qwen38-27b"
         or args.adapter != "template"

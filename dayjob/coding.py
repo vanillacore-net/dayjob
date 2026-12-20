@@ -271,7 +271,10 @@ def request(client, config, trace, messages, specs, role):
                 if effort == "off"
                 else {"enable_thinking": True, "reasoning_effort": effort}
             )
-    if config.get("profile") == "qwen38-27b":
+    if config.get("profile") == "qwen4-35b-a3b":
+        data["reasoning_effort"] = effort
+        data["chat_template_kwargs"]["reasoning_effort"] = effort
+    if config.get("profile") in ("qwen38-27b", "qwen4-35b-a3b"):
         data.update(config["sampling"])
         data["chat_template_kwargs"]["preserve_thinking"] = config["preserve_thinking"]
     if specs:
@@ -366,7 +369,9 @@ def main():
     )
     p.add_argument("--base-url")
     p.add_argument("--model")
-    p.add_argument("--adapter", choices=["openai", "template"], default="openai")
+    p.add_argument(
+        "--adapter", choices=["openai", "template", "strata"], default="openai"
+    )
     p.add_argument(
         "--effort",
         nargs="+",
@@ -377,7 +382,7 @@ def main():
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--repeats", type=int, default=1)
     p.add_argument("--budget", type=int, default=16)
-    p.add_argument("--profile", choices=["technical", "qwen38-27b"])
+    p.add_argument("--profile", choices=["technical", "qwen38-27b", "qwen4-35b-a3b"])
     p.add_argument("--temperature", type=float)
     a = p.parse_args()
     cases = list(repositories())
@@ -410,7 +415,7 @@ def main():
     if len(set(a.effort)) != len(a.effort) or len(set(a.mode)) != len(a.mode):
         p.error("duplicate matrix axis")
     if not a.profile:
-        p.error("explicit --profile required: technical or qwen38-27b")
+        p.error("explicit --profile required: technical, qwen38-27b or qwen4-35b-a3b")
     try:
         profiles = {e: sampling(a, e) for e in a.effort}
     except ValueError as exc:
