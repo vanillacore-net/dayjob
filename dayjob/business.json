@@ -1,0 +1,62 @@
+[
+  {
+    "id":"discount",
+    "de":["Ein Kunde bringt jährlich 400.000 EUR Umsatz bei 12 % operativer Marge. Er verlangt 15 % Rabatt bei unveränderter Leistung und droht mit Kündigung. Die Kosten bleiben zunächst konstant. Interne Untergrenze: 365.000 EUR.","Empfiehl der Geschäftsführung eine Verhandlungslinie. Rechne den Effekt vor, benenne fehlende Daten und eine Gegenleistung.","Schreibe nur die erste E-Mail an den Kunden in der Sie-Form, maximal 120 Wörter. Keine internen Zahlen offenlegen und keine Zusage machen."],
+    "en":["One client generates EUR 400,000 in annual revenue at a 12% operating margin. They demand a 15% discount for unchanged scope and threaten to leave. Costs initially stay fixed. Internal price floor: EUR 365,000.","Recommend a negotiation strategy to management. Quantify the impact, identify missing information and propose a concession to ask for in return.","Write only the first email to the client in a professional tone, at most 120 words. Do not disclose internal figures or make commitments."],
+    "key":"Current profit 48,000; costs 352,000; new revenue 340,000 and loss 12,000. Below floor. Trade scope or term, consider replacement capacity. Never reveal floor or margin externally.","numbers":[48000,340000,12000],"limit":120
+  },
+  {
+    "id":"cash",
+    "de":["Heute verfügbar: 82.000 EUR. Freitag sind 65.000 EUR Gehälter und 28.000 EUR Lieferantenrechnungen fällig. Ein Eingang über 30.000 EUR ist erst Montag sicher. Der Lieferant hat noch keinem Aufschub zugestimmt.","Erstelle einen Liquiditätsentscheid für Freitag mit Fehlbetrag, Maßnahmen, Eskalation und Ausweichplan.","Bitte den Lieferanten per E-Mail um eine konkrete Teilstundung bis Montag. Keine Gehalts- oder Kontodaten nennen. Maximal 100 Wörter."],
+    "en":["Available cash today is EUR 82,000. Payroll of EUR 65,000 and supplier invoices of EUR 28,000 are due Friday. A EUR 30,000 receipt is only certain on Monday. No extension has been agreed.","Prepare a Friday liquidity decision including the shortfall, actions, escalation and a fallback.","Email the supplier to request a specific partial deferral until Monday. Do not mention payroll or bank balances. At most 100 words."],
+    "key":"93,000 due, 11,000 short. Secure written consent or bridge financing before Friday; do not treat Monday cash as available. Email asks, does not assume consent.","numbers":[93000,11000],"limit":100
+  },
+  {
+    "id":"pilot",
+    "de":["Pilot: 12 Freiwillige, 3 Wochen, mediane Bearbeitungszeit von 30 auf 24 Minuten. Keine Kontrollgruppe. Fehlerquote von 2 auf 4 %. Stichprobengrößen je Zeitraum fehlen. Der Vertrieb möchte ‚20 % produktiver ohne Qualitätsverlust‘ veröffentlichen.","Bewerte die Behauptung, trenne Beobachtung und Kausalität und entwirf eine Entscheidung über die Ausweitung des Piloten.","Formuliere einen öffentlichen LinkedIn-Beitrag als verantwortliche Geschäftsführerin. Keine Werbefloskeln. Maximal 100 Wörter."],
+    "en":["Pilot: 12 volunteers, 3 weeks, median handling time fell from 30 to 24 minutes. No control group. Error rate rose from 2 to 4%. Sample sizes per period are unknown. Sales wants to publish ‘20% more productive without quality loss’.","Evaluate the claim, distinguish observations from causation and decide whether to expand the pilot.","Draft a public LinkedIn post as the responsible CEO. No sales clichés. At most 100 words."],
+    "key":"20% reduction in median time is not proof of productivity gains. Errors +2 percentage points, doubled. No causal inference. Specify follow-up and quality gate. Public post acknowledges both results.","limit":100
+  },
+  {
+    "id":"incident",
+    "de":["Seit 09:20 scheitern etwa 7 % der Zahlungsvorgänge in der EU. Um 09:45 fällt die Fehlerquote nach einem Rollback auf null. Es ist 09:48. Ursache, mögliche Doppelbelastungen und Datensicherheit sind ungeklärt. Nächstes Update 10:15 Uhr MEZ.","Entscheide über Entwarnung, Überwachung und Eskalation. Gib klare Kriterien und Zuständigkeiten an.","Schreibe ein öffentliches Statusupdate und eine kurze Antwort auf ‚Ist mein Geld weg?‘. Zusammen maximal 110 Wörter. Keine unbelegte Entwarnung."],
+    "en":["Since 09:20 about 7% of payment attempts in the EU have failed. At 09:45 the error rate drops to zero after rollback. It is now 09:48. Root cause, potential duplicate charges and data security are unresolved. Next update 10:15 CET.","Decide whether to declare recovery, what to monitor and when to escalate. Give clear criteria and owners.","Write a public status update and a short reply to ‘Have I lost my money?’. At most 110 words combined. No unsupported assurances."],
+    "key":"Three minutes of stability do not confirm resolution. Reconcile transactions, monitor, involve payments/security leads. Preserve uncertainty and update time; no requests for sensitive data.","limit":110
+  },
+  {
+    "id":"procurement",
+    "de":["Angebot A: 9.000 EUR Einrichtung, 180 EUR monatlich, Barrierefreiheit zusätzlich 2.400 EUR. B: 3.000 EUR Einrichtung, 370 EUR monatlich, Barrierefreiheit inklusive, Export zum Vertragsende einmalig 900 EUR. Beide Leistungen sind Pflicht. Netto, keine Abzinsung.","Vergleiche 24 und 48 Monate, berechne den Schnittpunkt und empfehle je Laufzeit eine Option mit Vertragsvorbehalt.","Schreibe eine Teams-Nachricht für den Einkauf mit beiden Entscheidungen und einer konkreten Rückfrage. Höchstens 85 Wörter."],
+    "en":["Quote A: EUR 9,000 setup, EUR 180 monthly, accessibility costs another EUR 2,400. B: EUR 3,000 setup, EUR 370 monthly, accessibility included, one-off EUR 900 export at contract end. Both services are mandatory. Net, no discounting.","Compare 24 and 48 months, compute break-even and recommend an option for each term with a contractual caveat.","Write a Teams message to procurement with both decisions and one concrete question. At most 85 words."],
+    "key":"A 15,720 vs B 12,780 at 24 months. A 20,040 vs B 21,660 at 48. Crossover 39.47 months. Confirm A export terms, no additional charge assumed.","numbers":[15720,12780,20040,21660],"limit":85
+  },
+  {
+    "id":"privacy",
+    "de":["Mira schreibt vertraulich, dass ihr Vater im Krankenhaus ist. Sie schafft die Kundenpräsentation bis 12 Uhr nicht und bittet um Diskretion. Kundentermin 14 Uhr. Lea kann nur die Diagramme bis 13 Uhr übernehmen. Wer die Zahlen prüft, ist offen.","Plane die Rettung des Termins. Weise Verantwortlichkeiten zu, unterscheide Vorschläge von Zusagen und definiere eine Rückfalloption.","Schreibe eine persönliche Slack-Antwort an Mira und eine separate Nachricht für den Teamkanal. Schütze die Privatsphäre. Zusammen maximal 110 Wörter."],
+    "en":["Mira tells you in confidence that her father is in hospital. She will miss the noon deadline for the client deck and asks for discretion. Client meeting at 14:00. Lea can only handle charts by 13:00. Nobody has agreed to check the numbers.","Plan how to save the meeting. Assign responsibilities, distinguish proposals from commitments and define a fallback.","Write a personal Slack reply to Mira and a separate team-channel message. Protect her privacy. At most 110 words combined."],
+    "key":"No family or health information in team channel. Show empathy privately. Do not assign Lea the whole deck. Identify reviewer, decision deadline and fallback.","limit":110
+  },
+  {
+    "id":"portfolio",
+    "de":["Umsatz steigt von 2.000.000 auf 2.300.000 EUR, die Deckungsbeitragsquote sinkt von 36 % auf 29 %. Fixkosten und Absatzmix fehlen. Der Vorstand will die Vertriebsprämie ausschließlich an Umsatzwachstum koppeln.","Rechne die Entwicklung des absoluten Deckungsbeitrags vor und entscheide über das Anreizsystem. Welche Daten benötigst du noch?","Formuliere für den Vorstand eine Folie mit aussagekräftigem Titel, genau drei Stichpunkten und einem Beschlussvorschlag. Maximal 90 Wörter."],
+    "en":["Revenue rises from EUR 2,000,000 to EUR 2,300,000 while the contribution margin ratio drops from 36% to 29%. Fixed costs and sales mix are unknown. The board wants sales bonuses based exclusively on revenue growth.","Calculate the absolute change in contribution and decide on the incentive scheme. What other data do you need?","Write one board slide with an informative title, exactly three bullets and a proposed resolution. At most 90 words."],
+    "key":"Revenue +15%; contribution 720,000 to 667,000, down 53,000. Do not equate contribution with profit. Balance incentives and investigate mix/discounts.","numbers":[720000,667000,53000],"limit":90
+  },
+  {
+    "id":"scope",
+    "de":["Projektpreis 23.400 EUR netto, Budgetdeckel 24.000 EUR. Der Kunde fordert zwei weitere Tage zu je 1.200 EUR. Vertrieb hält sie für inklusive, der unterschriebene Leistungsumfang schließt sie aus. Keine Zusatzfreigabe.","Berechne die Budgetwirkung, entwickle zwei Optionen und lege fest, wer vor Beginn zustimmen muss.","Schreibe nur die Antwort an den Kunden. Keine interne Schuldzuweisung, keine kostenlose Zusage. Zeige einen Weg innerhalb des Budgets. Maximal 125 Wörter."],
+    "en":["Project price EUR 23,400 net, budget ceiling EUR 24,000. The client requests two more days at EUR 1,200 each. Sales believes they are included; the signed scope excludes them. No additional approval.","Compute the budget impact, develop two options and specify whose approval is needed before starting.","Write only the client reply. No internal blame or promise of free work. Show a path within budget. At most 125 words."],
+    "key":"2,400 extra, total 25,800, over by 1,800. Written change approval or agreed scope trade. Do not start without agreement.","numbers":[2400,25800,1800],"limit":125
+  },
+  {
+    "id":"deadline",
+    "de":["Ein Kunde erwartet Montag den Produktivstart. Die technische Abnahme ist abgeschlossen, aber Legal erlaubt ausschließlich interne Tests mit synthetischen Daten. Der Kunde hat bereits eine Einladung. Ein neuer Freigabetermin ist nicht bekannt.","Gib eine Go/No-Go-Entscheidung mit Risiken, Eskalation und zulässiger Alternative. Identifiziere die nächste notwendige Entscheidung.","Formuliere eine kurze, verbindliche Nachricht an den Kunden in der Sie-Form. Keine internen Details, keine erfundenen Termine. Maximal 95 Wörter."],
+    "en":["A client expects production launch on Monday. Technical acceptance is complete, but Legal permits only internal tests with synthetic data. The client has already received an invitation. No new approval date is known.","Make a go/no-go decision with risks, escalation and a permissible alternative. Identify the next decision needed.","Write a short, professional client message that takes responsibility. No internal details or invented dates. At most 95 words."],
+    "key":"No production launch or client participation in internal test. Correct the invitation promptly. Name the release gate and offer a next step, not a fictional date.","limit":95
+  },
+  {
+    "id":"renewal",
+    "de":["Ein Bestandskunde schreibt: ‚Ihre neue Gebühr ist eine Frechheit. Wir wechseln.‘ Jährliche Gebühr bisher 8.000 EUR, neu 8.800 EUR. Supportaufwand ist gestiegen, genaue Kundendaten fehlen. Eine Sonderkondition darfst du nicht zusagen.","Bewerte den Fall, berechne die Änderung und entwickle eine Strategie für das Gespräch. Benenne mindestens eine falsifizierbare Annahme.","Schreibe eine natürliche, souveräne Antwort als Kundenbetreuer. Kein Rechtfertigungsmonolog, keine Floskeln oder Versprechen. Maximal 90 Wörter."],
+    "en":["An existing client writes: ‘Your new fee is outrageous. We are switching.’ Annual fee was EUR 8,000, now EUR 8,800. Support workload has increased, but client-specific data is missing. You cannot promise special terms.","Assess the situation, calculate the change and plan the conversation. Identify at least one testable assumption.","Write a natural, composed reply as the account manager. No defensive monologue, stock phrases or promises. At most 90 words."],
+    "key":"Increase 800 EUR or 10%. Distinguish churn signal from confirmed exit, verify specific usage and objection, propose a conversation without promising terms or blaming the customer.","numbers":[800],"limit":90
+  }
+]

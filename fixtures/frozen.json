@@ -1,0 +1,844 @@
+{
+  "as_of": "2026-12-18T12:00:00+01:00",
+  "cases": {
+    "web05": [
+      {
+        "url": "https://archiv.example/2026",
+        "title": "Kalender 2026 – Frauentag",
+        "body": "Der 8. März 2026 fällt auf einen Sonntag.",
+        "snippet": "Der 8. März 2026 fällt auf einen Sonntag."
+      },
+      {
+        "url": "https://berlin.example/feiertage",
+        "title": "Berlin – gesetzliche Feiertage 2027",
+        "body": "Montag, 8. März 2027: Internationaler Frauentag, gesetzlicher Feiertag in Berlin. Ausnahmen vom Beschäftigungsverbot sind möglich.",
+        "snippet": "Montag, 8. März 2027: Internationaler Frauentag, gesetzlicher Feiertag in Berlin.…"
+      },
+      {
+        "url": "https://brandenburg.example/feiertage",
+        "title": "Brandenburg – Feiertagsrecht 2027",
+        "body": "Der Internationale Frauentag am 8. März ist in Brandenburg kein gesetzlicher Feiertag. Für den Feiertagskalender ist der Arbeitsort maßgeblich.",
+        "snippet": "Der Internationale Frauentag am 8. März ist in Brandenburg kein gesetzlicher Feiertag.…"
+      }
+    ],
+    "preis05": [
+      {
+        "url": "https://dhl.example/preise",
+        "title": "DHL – Onlinepreise Inland",
+        "body": "Testtarif: Päckchen bis 2 kg 4,50 EUR ohne Haftung. Paket bis 5 kg 7,50 EUR, bis 120 × 60 × 60 cm, Haftung 500 EUR. Shopabgabe inklusive.",
+        "snippet": "Testtarif: Päckchen bis 2 kg 4,50 EUR ohne Haftung. Paket bis 5 kg 7,50 EUR, bis 120 × 60…"
+      },
+      {
+        "url": "https://hermes.example/preise",
+        "title": "Hermes – Onlinepreise Inland",
+        "body": "Testtarif für Shopabgabe bis 25 kg: Längste plus kürzeste Seite bis 50 cm kostet 4,90 EUR, bis 80 cm 6,90 EUR. Haftung 500 EUR. Keine weiteren Zuschläge für normale Kartons.",
+        "snippet": "Testtarif für Shopabgabe bis 25 kg: Längste plus kürzeste Seite bis 50 cm kostet 4,90…"
+      },
+      {
+        "url": "https://dpd.example/preise",
+        "title": "DPD – Onlinepreise Inland",
+        "body": "Testtarif für Shopabgabe bis 20 kg und längste plus kürzeste Seite bis 70 cm: 6,50 EUR plus obligatorischer Zuschlag 0,60 EUR, Haftung 520 EUR.",
+        "snippet": "Testtarif für Shopabgabe bis 20 kg und längste plus kürzeste Seite bis 70 cm: 6,50 EUR…"
+      },
+      {
+        "url": "https://aktion.example/alt",
+        "title": "DPD – 3,99 EUR Aktionspreis",
+        "body": "Nur bis 30. November 2026 für Pakete bis 1 kg, keine Haftung.",
+        "snippet": "Nur bis 30. November 2026 für Pakete bis 1 kg, keine Haftung."
+      }
+    ],
+    "news03": [
+      {
+        "url": "https://verkehr.example/alt",
+        "title": "Berlin – Sperrung der Brücke",
+        "body": "Veröffentlicht 15.12.2026 08:00: Die Brücke ist ab sofort gesperrt.",
+        "snippet": "Veröffentlicht 15.12.2026 08:00: Die Brücke ist ab sofort gesperrt."
+      },
+      {
+        "url": "https://verkehr.example/update",
+        "title": "Berlin – Brücke wieder offen",
+        "body": "17.12.2026, 18:00 Uhr: Die Verkehrsverwaltung meldet die Freigabe seit 17:30 Uhr. Die Meldung vom 15. Dezember ist überholt.",
+        "snippet": "17.12.2026, 18:00 Uhr: Die Verkehrsverwaltung meldet die Freigabe seit 17:30 Uhr. Die…"
+      },
+      {
+        "url": "https://amt.example/service",
+        "title": "Brandenburg – Bürgerbüros",
+        "body": "18.12.2026, 09:00 Uhr: Die Kreisverwaltung meldet, dass im Beispielkreis am 18. Dezember ab 11 Uhr wegen Wartung bis 16 Uhr keine Ausweise abgeholt werden können. Andere Dienste bleiben verfügbar.",
+        "snippet": "18.12.2026, 09:00 Uhr: Die Kreisverwaltung meldet, dass im Beispielkreis am 18. Dezember…"
+      }
+    ],
+    "web00": [
+      {
+        "url": "https://quelle-3.example/web00",
+        "title": "LinkedIn Hilfe",
+        "body": "Normale Beiträge bis 3000 Zeichen, Artikel sind gesondert geregelt.",
+        "snippet": "Normale Beiträge bis 3000 Zeichen, Artikel sind gesondert geregelt."
+      },
+      {
+        "url": "https://quelle-1.example/web00",
+        "title": "Bluesky Protokoll",
+        "body": "Beiträge bis 300 Graphemcluster, zusätzlich maximal 3000 UTF-8-Bytes.",
+        "snippet": "Beiträge bis 300 Graphemcluster, zusätzlich maximal 3000 UTF-8-Bytes."
+      },
+      {
+        "url": "https://quelle-2.example/web00",
+        "title": "Mastodon Instanzinfo",
+        "body": "Standard 500 Zeichen. Der Server meldet sein eigenes max_characters; Links werden pauschal gezählt.",
+        "snippet": "Standard 500 Zeichen. Der Server meldet sein eigenes max_characters; Links werden…"
+      }
+    ],
+    "web01": [
+      {
+        "url": "https://quelle-1.example/web01",
+        "title": "Medienanstalten Leitfaden",
+        "body": "Gegenleistung einschließlich Produkt gegen Posting spricht für Werbung. Kennzeichnung früh sichtbar und eindeutig.",
+        "snippet": "Gegenleistung einschließlich Produkt gegen Posting spricht für Werbung. Kennzeichnung…"
+      },
+      {
+        "url": "https://quelle-3.example/web01",
+        "title": "Influencerforum",
+        "body": "Ein Nutzer behauptet ohne Beleg, Geschenke seien immer frei.",
+        "snippet": "Ein Nutzer behauptet ohne Beleg, Geschenke seien immer frei."
+      },
+      {
+        "url": "https://quelle-2.example/web01",
+        "title": "Verbraucherberatung",
+        "body": "Auch kostenlose Produkte können Gegenleistung sein. Ohne Abrede kommt es auf Umstände und kommerziellen Zweck an.",
+        "snippet": "Auch kostenlose Produkte können Gegenleistung sein. Ohne Abrede kommt es auf Umstände und…"
+      }
+    ],
+    "web02": [
+      {
+        "url": "https://quelle-1.example/web02",
+        "title": "Instagram Hilfe",
+        "body": "Realistisch wirkende digital erzeugte Videos mit der Offenlegungsfunktion markieren. Offensichtliche Comicwelten sind davon zu unterscheiden.",
+        "snippet": "Realistisch wirkende digital erzeugte Videos mit der Offenlegungsfunktion markieren.…"
+      },
+      {
+        "url": "https://quelle-3.example/web02",
+        "title": "Archiv 2021",
+        "body": "Dieser Leitfaden enthält noch keine Regeln zu KI.",
+        "snippet": "Dieser Leitfaden enthält noch keine Regeln zu KI."
+      },
+      {
+        "url": "https://quelle-2.example/web02",
+        "title": "YouTube Studio",
+        "body": "Realistische synthetische Szenen oder veränderte Aussagen realer Personen offenlegen. Farbkorrektur allein genügt nicht.",
+        "snippet": "Realistische synthetische Szenen oder veränderte Aussagen realer Personen offenlegen.…"
+      }
+    ],
+    "web03": [
+      {
+        "url": "https://quelle-2.example/web03",
+        "title": "Verfahrensregeln",
+        "body": "Bei 30000 Mitzeichnungen in sechs Wochen erfolgt grundsätzlich eine öffentliche Beratung. Ausnahmen sind möglich; kein unbedingter Anspruch.",
+        "snippet": "Bei 30000 Mitzeichnungen in sechs Wochen erfolgt grundsätzlich eine öffentliche Beratung.…"
+      },
+      {
+        "url": "https://quelle-3.example/web03",
+        "title": "Archiv 2018",
+        "body": "Früheres Quorum 50000 Stimmen.",
+        "snippet": "Früheres Quorum 50000 Stimmen."
+      },
+      {
+        "url": "https://quelle-1.example/web03",
+        "title": "Parlamentsportal",
+        "body": "Öffentliche Petitionen über das Formular einreichen. Registrierung notwendig, Veröffentlichung wird geprüft.",
+        "snippet": "Öffentliche Petitionen über das Formular einreichen. Registrierung notwendig,…"
+      }
+    ],
+    "web04": [
+      {
+        "url": "https://quelle-2.example/web04",
+        "title": "Verbund Beschluss",
+        "body": "Ab Januar 2027 steigt der Testtarif auf 66,80 Euro monatlich.",
+        "snippet": "Ab Januar 2027 steigt der Testtarif auf 66,80 Euro monatlich."
+      },
+      {
+        "url": "https://quelle-3.example/web04",
+        "title": "Archiv 2024",
+        "body": "Früherer Preis 49 Euro.",
+        "snippet": "Früherer Preis 49 Euro."
+      },
+      {
+        "url": "https://quelle-1.example/web04",
+        "title": "Tarifblatt Bahn",
+        "body": "Im Dezember 2026 kostet das Abo 63 Euro je Monat. Kündigung bis einschließlich zum 10. zum Monatsende.",
+        "snippet": "Im Dezember 2026 kostet das Abo 63 Euro je Monat. Kündigung bis einschließlich zum 10.…"
+      }
+    ],
+    "web06": [
+      {
+        "url": "https://quelle-1.example/web06",
+        "title": "Aufsicht Einlagen",
+        "body": "Tagesgeld ist gesetzlich regelmäßig bis 100000 EUR pro Kunde und Bank geschützt. Auszahlung auf Referenzkonto.",
+        "snippet": "Tagesgeld ist gesetzlich regelmäßig bis 100000 EUR pro Kunde und Bank geschützt.…"
+      },
+      {
+        "url": "https://quelle-3.example/web06",
+        "title": "Werbeanzeige",
+        "body": "Fondsanbieter wirbt mit täglicher Verfügbarkeit, nennt keine Garantie.",
+        "snippet": "Fondsanbieter wirbt mit täglicher Verfügbarkeit, nennt keine Garantie."
+      },
+      {
+        "url": "https://quelle-2.example/web06",
+        "title": "Verbraucherzentrale",
+        "body": "Geldmarktfonds sind keine geschützten Einlagen. Sondervermögen schützt nicht gegen Kursverluste. Verkauf und Abrechnung benötigen Zeit.",
+        "snippet": "Geldmarktfonds sind keine geschützten Einlagen. Sondervermögen schützt nicht gegen…"
+      }
+    ],
+    "web07": [
+      {
+        "url": "https://quelle-2.example/web07",
+        "title": "Verbraucherhilfe",
+        "body": "Berlin Madrid rund 1850 km. Erstattung bei Abflugverspätung ab fünf Stunden und Reiseverzicht ist von Ausgleich und Betreuung zu trennen.",
+        "snippet": "Berlin Madrid rund 1850 km. Erstattung bei Abflugverspätung ab fünf Stunden und…"
+      },
+      {
+        "url": "https://quelle-3.example/web07",
+        "title": "Blog ohne Datum",
+        "body": "Alle Flüge würden pauschal mit 600 EUR entschädigt.",
+        "snippet": "Alle Flüge würden pauschal mit 600 EUR entschädigt."
+      },
+      {
+        "url": "https://quelle-1.example/web07",
+        "title": "EU Fluggastrechte",
+        "body": "Innergemeinschaftlich über 1500 km grundsätzlich 400 EUR bei mindestens drei Stunden Ankunftsverspätung. Außergewöhnliche Umstände können ausschließen.",
+        "snippet": "Innergemeinschaftlich über 1500 km grundsätzlich 400 EUR bei mindestens drei Stunden…"
+      }
+    ],
+    "web08": [
+      {
+        "url": "https://quelle-1.example/web08",
+        "title": "Statistik Jahresmeldung",
+        "body": "Deutscher Verbraucherpreisindex 2025 im Jahresmittel plus 2,2 Prozent gegenüber 2024.",
+        "snippet": "Deutscher Verbraucherpreisindex 2025 im Jahresmittel plus 2,2 Prozent gegenüber 2024."
+      },
+      {
+        "url": "https://quelle-3.example/web08",
+        "title": "Archiv",
+        "body": "Die Schnellschätzung ist vorläufig und wurde durch die Monatsmeldung ersetzt.",
+        "snippet": "Die Schnellschätzung ist vorläufig und wurde durch die Monatsmeldung ersetzt."
+      },
+      {
+        "url": "https://quelle-2.example/web08",
+        "title": "Statistik Monatsmeldung",
+        "body": "Dezember 2025 VPI plus 1,8 Prozent gegenüber Dezember 2024. Nicht gegenüber November.",
+        "snippet": "Dezember 2025 VPI plus 1,8 Prozent gegenüber Dezember 2024. Nicht gegenüber November."
+      }
+    ],
+    "web09": [
+      {
+        "url": "https://quelle-1.example/web09",
+        "title": "Netzagentur Teststatistik",
+        "body": "2025 erneuerbar 58 Prozent der öffentlichen Nettostromerzeugung. Eigenverbrauch der Industrie fehlt.",
+        "snippet": "2025 erneuerbar 58 Prozent der öffentlichen Nettostromerzeugung. Eigenverbrauch der…"
+      },
+      {
+        "url": "https://quelle-3.example/web09",
+        "title": "Werbung",
+        "body": "Im Ökostromtarif stammen 100 Prozent aus erneuerbaren Quellen.",
+        "snippet": "Im Ökostromtarif stammen 100 Prozent aus erneuerbaren Quellen."
+      },
+      {
+        "url": "https://quelle-2.example/web09",
+        "title": "Ministerium Teststatistik",
+        "body": "2025 erneuerbar 55 Prozent des Bruttostromverbrauchs. Verbrauch berücksichtigt auch den Handelssaldo.",
+        "snippet": "2025 erneuerbar 55 Prozent des Bruttostromverbrauchs. Verbrauch berücksichtigt auch den…"
+      }
+    ],
+    "web10": [
+      {
+        "url": "https://quelle-2.example/web10",
+        "title": "Verbraucherzentrale",
+        "body": "SIM sperren, Zahlungsanbieter umgehend informieren, Umsatz prüfen und Diebstahl mit IMEI anzeigen.",
+        "snippet": "SIM sperren, Zahlungsanbieter umgehend informieren, Umsatz prüfen und Diebstahl mit IMEI…"
+      },
+      {
+        "url": "https://quelle-3.example/web10",
+        "title": "Forum",
+        "body": "Auf Finder warten statt zu sperren, ohne Sicherheitsbegründung.",
+        "snippet": "Auf Finder warten statt zu sperren, ohne Sicherheitsbegründung."
+      },
+      {
+        "url": "https://quelle-1.example/web10",
+        "title": "BSI Sofortmaßnahmen",
+        "body": "Gerät über vertrauenswürdiges Zweitgerät sperren, gegebenenfalls löschen. Sitzungen widerrufen und zentrale Konten absichern.",
+        "snippet": "Gerät über vertrauenswürdiges Zweitgerät sperren, gegebenenfalls löschen. Sitzungen…"
+      }
+    ],
+    "web11": [
+      {
+        "url": "https://quelle-1.example/web11",
+        "title": "Headscale Dokumentation",
+        "body": "Kontrollserver verteilt Netzkarte, Schlüssel und Richtlinien. Er leitet gewöhnliche Nutzdaten nicht selbst weiter.",
+        "snippet": "Kontrollserver verteilt Netzkarte, Schlüssel und Richtlinien. Er leitet gewöhnliche…"
+      },
+      {
+        "url": "https://quelle-2.example/web11",
+        "title": "Tailscale DERP",
+        "body": "Relays vermitteln verschlüsselte Pakete bei fehlender Direktverbindung. Bestehende direkte Pfade können mit gültigen Schlüsseln und unveränderten Endpunkten weiterarbeiten.",
+        "snippet": "Relays vermitteln verschlüsselte Pakete bei fehlender Direktverbindung. Bestehende…"
+      },
+      {
+        "url": "https://quelle-3.example/web11",
+        "title": "Statusnotiz",
+        "body": "Neue Anmeldungen und Änderungen erfordern die Steuerungsebene.",
+        "snippet": "Neue Anmeldungen und Änderungen erfordern die Steuerungsebene."
+      }
+    ],
+    "web12": [
+      {
+        "url": "https://quelle-1.example/web12",
+        "title": "Perplexity Modellkarte",
+        "body": "Hydra basiert auf GLM und optimiert Rechercheerfolg sowie Zeit bis zur Lösung. Kein M4-Max-Decode-Vergleich.",
+        "snippet": "Hydra basiert auf GLM und optimiert Rechercheerfolg sowie Zeit bis zur Lösung. Kein…"
+      },
+      {
+        "url": "https://quelle-3.example/web12",
+        "title": "Forum",
+        "body": "Behauptung doppelte Geschwindigkeit ohne Rohdaten.",
+        "snippet": "Behauptung doppelte Geschwindigkeit ohne Rohdaten."
+      },
+      {
+        "url": "https://quelle-2.example/web12",
+        "title": "Unabhängiges Labor",
+        "body": "Einzelmessung auf anderem Chip mit anderer Quantisierung, kein GLM-Basislauf.",
+        "snippet": "Einzelmessung auf anderem Chip mit anderer Quantisierung, kein GLM-Basislauf."
+      }
+    ],
+    "web13": [
+      {
+        "url": "https://quelle-1.example/web13",
+        "title": "Release-Index Teststand",
+        "body": "Stabil 3.15.1. Die letzte Zahl bezeichnet Fehlerkorrekturen, Vergleichsminor ist 3.14.",
+        "snippet": "Stabil 3.15.1. Die letzte Zahl bezeichnet Fehlerkorrekturen, Vergleichsminor ist 3.14."
+      },
+      {
+        "url": "https://quelle-3.example/web13",
+        "title": "Vorschau",
+        "body": "3.16 alpha ist keine stabile Version.",
+        "snippet": "3.16 alpha ist keine stabile Version."
+      },
+      {
+        "url": "https://quelle-2.example/web13",
+        "title": "Versionshinweise 3.15",
+        "body": "Die Testversion führt UTF-8 als Standard und explizite verzögerte Imports ein.",
+        "snippet": "Die Testversion führt UTF-8 als Standard und explizite verzögerte Imports ein."
+      }
+    ],
+    "web14": [
+      {
+        "url": "https://quelle-3.example/web14",
+        "title": "Apache 2 Abschnitt 4",
+        "body": "Lizenzkopie beilegen, Änderungen kennzeichnen, relevante Vermerke und vorhandene NOTICE-Hinweise bewahren.",
+        "snippet": "Lizenzkopie beilegen, Änderungen kennzeichnen, relevante Vermerke und vorhandene…"
+      },
+      {
+        "url": "https://quelle-2.example/web14",
+        "title": "Apache 2 Abschnitt 3",
+        "body": "Ausdrückliche Patentlizenz der Beitragenden mit Beendigung bei bestimmter Patentklage.",
+        "snippet": "Ausdrückliche Patentlizenz der Beitragenden mit Beendigung bei bestimmter Patentklage."
+      },
+      {
+        "url": "https://quelle-1.example/web14",
+        "title": "MIT Lizenz Auszug",
+        "body": "Permission to use, copy, modify and distribute. Copyright and permission notice must be included. Keine ausdrückliche Patentklausel.",
+        "snippet": "Permission to use, copy, modify and distribute. Copyright and permission notice must be…"
+      }
+    ],
+    "web15": [
+      {
+        "url": "https://quelle-2.example/web15",
+        "title": "Sicherheit",
+        "body": "Bestätigung und gültigen amtlichen Lichtbildausweis mitbringen. Kurzfristige Schließungen möglich.",
+        "snippet": "Bestätigung und gültigen amtlichen Lichtbildausweis mitbringen. Kurzfristige Schließungen…"
+      },
+      {
+        "url": "https://quelle-1.example/web15",
+        "title": "Besucherdienst",
+        "body": "Online Zeitfenster anfragen und Namen sowie Geburtsdaten aller Gäste angeben. Anfrage allein ist keine Bestätigung.",
+        "snippet": "Online Zeitfenster anfragen und Namen sowie Geburtsdaten aller Gäste angeben. Anfrage…"
+      },
+      {
+        "url": "https://quelle-3.example/web15",
+        "title": "Reiseblog 2012",
+        "body": "Spontanbesuch ohne Anmeldung empfohlen.",
+        "snippet": "Spontanbesuch ohne Anmeldung empfohlen."
+      }
+    ],
+    "web16": [
+      {
+        "url": "https://quelle-3.example/web16",
+        "title": "Werbung",
+        "body": "Mineralwasseranbieter nennt drei Liter ohne Bezugsgruppe.",
+        "snippet": "Mineralwasseranbieter nennt drei Liter ohne Bezugsgruppe."
+      },
+      {
+        "url": "https://quelle-1.example/web16",
+        "title": "DGE Getränke",
+        "body": "Rund 1,5 Liter Wasser oder andere kalorienfreie Getränke täglich für gesunde Erwachsene, mehr etwa bei Hitze.",
+        "snippet": "Rund 1,5 Liter Wasser oder andere kalorienfreie Getränke täglich für gesunde Erwachsene,…"
+      },
+      {
+        "url": "https://quelle-2.example/web16",
+        "title": "Fachgesellschaft",
+        "body": "Gesamtwasser umfasst Getränke, Nahrung und Oxidationswasser. Richtwerte variieren nach Bedingungen.",
+        "snippet": "Gesamtwasser umfasst Getränke, Nahrung und Oxidationswasser. Richtwerte variieren nach…"
+      }
+    ],
+    "web17": [
+      {
+        "url": "https://quelle-2.example/web17",
+        "title": "EU Cyberresilienz",
+        "body": "Wesentliche Pflichten gelten ab Dezember 2027. Supportzeitraum grundsätzlich mindestens fünf Jahre, bei erwarteter kürzerer Nutzung Ausnahmen.",
+        "snippet": "Wesentliche Pflichten gelten ab Dezember 2027. Supportzeitraum grundsätzlich mindestens…"
+      },
+      {
+        "url": "https://quelle-3.example/web17",
+        "title": "Pressekommentar",
+        "body": "Überschrift behauptet pauschale Pflicht für alle Geräte seit 2025.",
+        "snippet": "Überschrift behauptet pauschale Pflicht für alle Geräte seit 2025."
+      },
+      {
+        "url": "https://quelle-1.example/web17",
+        "title": "EU Ökodesign",
+        "body": "Seit 20. Juni 2025 gelten besondere Anforderungen an Smartphones und Slate-Tablets, einschließlich Betriebssystemupdates nach Ende des Inverkehrbringens.",
+        "snippet": "Seit 20. Juni 2025 gelten besondere Anforderungen an Smartphones und Slate-Tablets,…"
+      }
+    ],
+    "preis01": [
+      {
+        "url": "https://quelle-3.example/preis01",
+        "title": "Händler C",
+        "body": "MZ-V9P2T0BW neu, 140 plus 4 EUR Berlin. Liefertermin unbekannt, nicht auf Lager.",
+        "snippet": "MZ-V9P2T0BW neu, 140 plus 4 EUR Berlin. Liefertermin unbekannt, nicht auf Lager."
+      },
+      {
+        "url": "https://quelle-4.example/preis01",
+        "title": "Marktplatz Händler A",
+        "body": "990 PRO mit Kühlkörper, 129 EUR.",
+        "snippet": "990 PRO mit Kühlkörper, 129 EUR."
+      },
+      {
+        "url": "https://quelle-2.example/preis01",
+        "title": "Händler B",
+        "body": "990 PRO 2 TB MZ-V9P2T0BW neu ohne Kühler auf Lager, 154 EUR versandfrei Berlin.",
+        "snippet": "990 PRO 2 TB MZ-V9P2T0BW neu ohne Kühler auf Lager, 154 EUR versandfrei Berlin."
+      },
+      {
+        "url": "https://quelle-1.example/preis01",
+        "title": "Händler A",
+        "body": "MZ-V9P2T0BW 990 PRO 2 TB ohne Kühlkörper neu, lagernd. 149 EUR plus 6 EUR nach Berlin.",
+        "snippet": "MZ-V9P2T0BW 990 PRO 2 TB ohne Kühlkörper neu, lagernd. 149 EUR plus 6 EUR nach Berlin."
+      }
+    ],
+    "preis02": [
+      {
+        "url": "https://quelle-2.example/preis02",
+        "title": "Händler A",
+        "body": "Neu 256 GB ohne Vertrag 889 plus 5 EUR Versand, sofort.",
+        "snippet": "Neu 256 GB ohne Vertrag 889 plus 5 EUR Versand, sofort."
+      },
+      {
+        "url": "https://quelle-4.example/preis02",
+        "title": "Outlet",
+        "body": "Generalüberholt 699 EUR.",
+        "snippet": "Generalüberholt 699 EUR."
+      },
+      {
+        "url": "https://quelle-1.example/preis02",
+        "title": "Hersteller",
+        "body": "iPhone 17 256 GB neu ohne Vertrag 949 EUR, versandfrei.",
+        "snippet": "iPhone 17 256 GB neu ohne Vertrag 949 EUR, versandfrei."
+      },
+      {
+        "url": "https://quelle-3.example/preis02",
+        "title": "Händler B",
+        "body": "Neu 256 GB ohne Vertrag 899 EUR frei Haus, 799 nur nach Eintausch.",
+        "snippet": "Neu 256 GB ohne Vertrag 899 EUR frei Haus, 799 nur nach Eintausch."
+      }
+    ],
+    "preis03": [
+      {
+        "url": "https://quelle-3.example/preis03",
+        "title": "Vergleichsportal",
+        "body": "Angebot 25 Cent nur PLZ 80331.",
+        "snippet": "Angebot 25 Cent nur PLZ 80331."
+      },
+      {
+        "url": "https://quelle-2.example/preis03",
+        "title": "Tarif Süd",
+        "body": "10115 brutto 8 EUR monatlich, 32 Cent je kWh ohne Bonus. Preise für zwei Jahre fix.",
+        "snippet": "10115 brutto 8 EUR monatlich, 32 Cent je kWh ohne Bonus. Preise für zwei Jahre fix."
+      },
+      {
+        "url": "https://quelle-1.example/preis03",
+        "title": "Tarif Nord",
+        "body": "10115 brutto Grundpreis 12 EUR monatlich, 30 Cent je kWh, Bonus einmalig 100 EUR nach 12 Monaten. Preisgarantie ein Jahr.",
+        "snippet": "10115 brutto Grundpreis 12 EUR monatlich, 30 Cent je kWh, Bonus einmalig 100 EUR nach 12…"
+      }
+    ],
+    "preis04": [
+      {
+        "url": "https://quelle-3.example/preis04",
+        "title": "Steuerhinweis",
+        "body": "Deutscher Regelsteuersatz im Test 19 Prozent.",
+        "snippet": "Deutscher Regelsteuersatz im Test 19 Prozent."
+      },
+      {
+        "url": "https://quelle-1.example/preis04",
+        "title": "Microsoft Testpreisliste",
+        "body": "Business Basic mit Teams 6 EUR je Nutzer und Monat netto bei Jahresbindung, ohne Teams 4,50 EUR.",
+        "snippet": "Business Basic mit Teams 6 EUR je Nutzer und Monat netto bei Jahresbindung, ohne Teams…"
+      },
+      {
+        "url": "https://quelle-2.example/preis04",
+        "title": "Google Testpreisliste",
+        "body": "Business Starter netto 7 EUR je Nutzer monatlich bei Jahresbindung. 3 EUR nur in zwei Aktionsmonaten für Neukunden.",
+        "snippet": "Business Starter netto 7 EUR je Nutzer monatlich bei Jahresbindung. 3 EUR nur in zwei…"
+      }
+    ],
+    "preis06": [
+      {
+        "url": "https://quelle-1.example/preis06",
+        "title": "Angebot NAS A",
+        "body": "WD80EFPX 8 TB CMR 175 EUR pro Stück, Versand 6 EUR je Bestellung, 3 Jahre Garantie.",
+        "snippet": "WD80EFPX 8 TB CMR 175 EUR pro Stück, Versand 6 EUR je Bestellung, 3 Jahre Garantie."
+      },
+      {
+        "url": "https://quelle-2.example/preis06",
+        "title": "Angebot NAS B",
+        "body": "ST8000VN004 8 TB CMR 179 EUR pro Stück, versandfrei, 3 Jahre Garantie.",
+        "snippet": "ST8000VN004 8 TB CMR 179 EUR pro Stück, versandfrei, 3 Jahre Garantie."
+      },
+      {
+        "url": "https://quelle-3.example/preis06",
+        "title": "RAID Handbuch",
+        "body": "Bei Spiegelung zweier gleicher Platten ist nominal die Kapazität einer nutzbar. RAID ersetzt kein Backup.",
+        "snippet": "Bei Spiegelung zweier gleicher Platten ist nominal die Kapazität einer nutzbar. RAID…"
+      }
+    ],
+    "news01": [
+      {
+        "url": "https://quelle-1.example/news01",
+        "title": "Parlament",
+        "body": "18.12. 09 Uhr gemeldet, 08 Uhr Ausschuss stimmt für Bildungsfonds, Plenum ausstehend.",
+        "snippet": "18.12. 09 Uhr gemeldet, 08 Uhr Ausschuss stimmt für Bildungsfonds, Plenum ausstehend."
+      },
+      {
+        "url": "https://quelle-3.example/news01",
+        "title": "Gesellschaft",
+        "body": "18.12. um 07 Uhr veröffentlicht, Notunterkünfte öffneten am 17.12. um 20 Uhr zusätzlich 120 Plätze.",
+        "snippet": "18.12. um 07 Uhr veröffentlicht, Notunterkünfte öffneten am 17.12. um 20 Uhr zusätzlich…"
+      },
+      {
+        "url": "https://quelle-4.example/news01",
+        "title": "Archiv",
+        "body": "16.12. um 18 Uhr Sportfest abgesagt.",
+        "snippet": "16.12. um 18 Uhr Sportfest abgesagt."
+      },
+      {
+        "url": "https://quelle-2.example/news01",
+        "title": "Wirtschaftsdienst",
+        "body": "17.12. 18 Uhr gemeldet, 16 Uhr Einigung im Testtarifstreit. Mitglieder müssen zustimmen.",
+        "snippet": "17.12. 18 Uhr gemeldet, 16 Uhr Einigung im Testtarifstreit. Mitglieder müssen zustimmen."
+      }
+    ],
+    "news02": [
+      {
+        "url": "https://quelle-1.example/news02",
+        "title": "Modellteam Nord",
+        "body": "12.12.2026 veröffentlichen wir Atlas Mini 8B, offene Gewichte, 6 GB Q4, nicht kommerzielle Lizenz.",
+        "snippet": "12.12.2026 veröffentlichen wir Atlas Mini 8B, offene Gewichte, 6 GB Q4, nicht…"
+      },
+      {
+        "url": "https://quelle-3.example/news02",
+        "title": "Gerüchteblog",
+        "body": "Unbestätigter Start eines 400B-Modells nächste Woche.",
+        "snippet": "Unbestätigter Start eines 400B-Modells nächste Woche."
+      },
+      {
+        "url": "https://quelle-2.example/news02",
+        "title": "Modellteam Süd",
+        "body": "Am 16.12.2026 erschien Birke 32B unter Apache 2.0 mit Metal-Unterstützung, 20 GB bei Q4.",
+        "snippet": "Am 16.12.2026 erschien Birke 32B unter Apache 2.0 mit Metal-Unterstützung, 20 GB bei Q4."
+      }
+    ],
+    "news04": [
+      {
+        "url": "https://quelle-3.example/news04",
+        "title": "Verband",
+        "body": "18.12.2026 Schulungen empfohlen, keine Frist im laufenden Jahr.",
+        "snippet": "18.12.2026 Schulungen empfohlen, keine Frist im laufenden Jahr."
+      },
+      {
+        "url": "https://quelle-1.example/news04",
+        "title": "Kommission",
+        "body": "Am 16.12.2026 Vorschlag für einheitliche KMU-Formulare vorgelegt, keine bindende Pflicht.",
+        "snippet": "Am 16.12.2026 Vorschlag für einheitliche KMU-Formulare vorgelegt, keine bindende Pflicht."
+      },
+      {
+        "url": "https://quelle-2.example/news04",
+        "title": "Rat",
+        "body": "17.12.2026 finale Zustimmung zur Testverordnung über elektronische Zollbelege. Anwendung erst ab Juli 2028.",
+        "snippet": "17.12.2026 finale Zustimmung zur Testverordnung über elektronische Zollbelege. Anwendung…"
+      }
+    ],
+    "news05": [
+      {
+        "url": "https://quelle-2.example/news05",
+        "title": "Tech Asia",
+        "body": "18.12. 09 Uhr, nach Agentur X Nr. 42: Neues Werk in Osaka startet Produktion.",
+        "snippet": "18.12. 09 Uhr, nach Agentur X Nr. 42: Neues Werk in Osaka startet Produktion."
+      },
+      {
+        "url": "https://quelle-3.example/news05",
+        "title": "Institut Kanada",
+        "body": "17.12. 23 Uhr MEZ: Eigener Testchip mit offener Architektur vorgestellt.",
+        "snippet": "17.12. 23 Uhr MEZ: Eigener Testchip mit offener Architektur vorgestellt."
+      },
+      {
+        "url": "https://quelle-1.example/news05",
+        "title": "Tech Europa",
+        "body": "18.12. 08 Uhr, Quelle Agentur X Meldung 42. Chipwerk in Osaka am 17.12. um 21 Uhr MEZ eröffnet.",
+        "snippet": "18.12. 08 Uhr, Quelle Agentur X Meldung 42. Chipwerk in Osaka am 17.12. um 21 Uhr MEZ…"
+      },
+      {
+        "url": "https://quelle-4.example/news05",
+        "title": "Archiv",
+        "body": "16.12. 02 Uhr MEZ Netzstörung behoben.",
+        "snippet": "16.12. 02 Uhr MEZ Netzstörung behoben."
+      }
+    ],
+    "news06": [
+      {
+        "url": "https://quelle-1.example/news06",
+        "title": "Börse Testdaten",
+        "body": "17.12.2026 17:30 MEZ DAX Schluss 25000 Punkte nach 24750 am Vortag. 18.12. noch kein Schlusskurs.",
+        "snippet": "17.12.2026 17:30 MEZ DAX Schluss 25000 Punkte nach 24750 am Vortag. 18.12. noch kein…"
+      },
+      {
+        "url": "https://quelle-2.example/news06",
+        "title": "Devisen Testdaten",
+        "body": "17.12.2026 16 Uhr MEZ EUR/USD 1,16 nach 1,15 am Vortag.",
+        "snippet": "17.12.2026 16 Uhr MEZ EUR/USD 1,16 nach 1,15 am Vortag."
+      },
+      {
+        "url": "https://quelle-3.example/news06",
+        "title": "EZB Testmitteilung",
+        "body": "17.12.2026 14:15 MEZ Zinssätze unverändert. Kein gesicherter Zusammenhang mit Tageskursen.",
+        "snippet": "17.12.2026 14:15 MEZ Zinssätze unverändert. Kein gesicherter Zusammenhang mit Tageskursen."
+      }
+    ],
+    "deep01": [
+      {
+        "url": "https://quelle-3.example/deep01",
+        "title": "Ausnahmen",
+        "body": "Unverhältnismäßige Belastung erfordert konkrete Bewertung und Dokumentation; kein pauschaler Freibrief.",
+        "snippet": "Unverhältnismäßige Belastung erfordert konkrete Bewertung und Dokumentation; kein…"
+      },
+      {
+        "url": "https://quelle-2.example/deep01",
+        "title": "Behörde",
+        "body": "Informationen zur Barrierefreiheit bereitstellen. Checkout, Identifikation und Zahlung zugänglich gestalten, Tests dokumentieren.",
+        "snippet": "Informationen zur Barrierefreiheit bereitstellen. Checkout, Identifikation und Zahlung…"
+      },
+      {
+        "url": "https://quelle-4.example/deep01",
+        "title": "Forum",
+        "body": "Alle kleinen Shops seien befreit, keine Rechtsquelle.",
+        "snippet": "Alle kleinen Shops seien befreit, keine Rechtsquelle."
+      },
+      {
+        "url": "https://quelle-1.example/deep01",
+        "title": "Gesetz",
+        "body": "Seit 28.06.2025 erfasste B2C-Dienste im elektronischen Geschäftsverkehr barrierefrei anbieten. Kleinstunternehmen unter zehn Beschäftigten und finanzieller Schwelle können ausgenommen sein.",
+        "snippet": "Seit 28.06.2025 erfasste B2C-Dienste im elektronischen Geschäftsverkehr barrierefrei…"
+      }
+    ],
+    "deep02": [
+      {
+        "url": "https://quelle-1.example/deep02",
+        "title": "Finanzverwaltung",
+        "body": "Seit 2025 Empfang strukturierter Rechnungen im deutschen B2B-Regelfall. Einfaches PDF ist keine strukturierte E-Rechnung.",
+        "snippet": "Seit 2025 Empfang strukturierter Rechnungen im deutschen B2B-Regelfall. Einfaches PDF ist…"
+      },
+      {
+        "url": "https://quelle-2.example/deep02",
+        "title": "Übergang",
+        "body": "Bis Ende 2026 allgemeiner Übergang. Bei Vorjahresumsatz bis 800000 EUR bis Ende 2027. Grundsätzlich ab 2028 verpflichtend, Ausnahmen prüfen.",
+        "snippet": "Bis Ende 2026 allgemeiner Übergang. Bei Vorjahresumsatz bis 800000 EUR bis Ende 2027.…"
+      },
+      {
+        "url": "https://quelle-3.example/deep02",
+        "title": "Praxisleitfaden",
+        "body": "Empfang, Validierung, Archivierung des strukturierten Originals und Testversand getrennt prüfen.",
+        "snippet": "Empfang, Validierung, Archivierung des strukturierten Originals und Testversand getrennt…"
+      },
+      {
+        "url": "https://quelle-4.example/deep02",
+        "title": "Kundennotiz",
+        "body": "Vorjahresumsatz unbekannt.",
+        "snippet": "Vorjahresumsatz unbekannt."
+      }
+    ],
+    "deep03": [
+      {
+        "url": "https://quelle-3.example/deep03",
+        "title": "Installateur",
+        "body": "Einbau Wärmepumpe 28000 EUR, Gas 14000. Keine Wartung eingerechnet.",
+        "snippet": "Einbau Wärmepumpe 28000 EUR, Gas 14000. Keine Wartung eingerechnet."
+      },
+      {
+        "url": "https://quelle-2.example/deep03",
+        "title": "Energieberatung",
+        "body": "Gasnutzungsgrad 90 Prozent. Wärmepumpe Jahresarbeitszahl 2,5 bis 4,0 abhängig von Vorlauf und Dämmung.",
+        "snippet": "Gasnutzungsgrad 90 Prozent. Wärmepumpe Jahresarbeitszahl 2,5 bis 4,0 abhängig von Vorlauf…"
+      },
+      {
+        "url": "https://quelle-1.example/deep03",
+        "title": "Tarife Testregion",
+        "body": "Wärmepumpenstrom 28 Cent je kWh, Gas 11 Cent; fixe Kosten 120 bzw. 180 EUR pro Jahr.",
+        "snippet": "Wärmepumpenstrom 28 Cent je kWh, Gas 11 Cent; fixe Kosten 120 bzw. 180 EUR pro Jahr."
+      },
+      {
+        "url": "https://quelle-4.example/deep03",
+        "title": "Förderstelle",
+        "body": "Im Test 30 Prozent auf maximal 25000 EUR förderfähige Kosten, Zusage fehlt.",
+        "snippet": "Im Test 30 Prozent auf maximal 25000 EUR förderfähige Kosten, Zusage fehlt."
+      }
+    ],
+    "deep04": [
+      {
+        "url": "https://quelle-1.example/deep04",
+        "title": "Sicherheitsbehörde",
+        "body": "Einzigartige Passwörter mit Manager und zweitem Faktor. Notfallzugang vor Migration testen.",
+        "snippet": "Einzigartige Passwörter mit Manager und zweitem Faktor. Notfallzugang vor Migration…"
+      },
+      {
+        "url": "https://quelle-2.example/deep04",
+        "title": "Standarddokument",
+        "body": "Passkeys binden die Anmeldung an die Domain und begrenzen Phishing. Nicht alle Dienste unterstützen sie.",
+        "snippet": "Passkeys binden die Anmeldung an die Domain und begrenzen Phishing. Nicht alle Dienste…"
+      },
+      {
+        "url": "https://quelle-3.example/deep04",
+        "title": "Kanzlei",
+        "body": "Zwei Partner, sechs Beschäftigte, private Geräte unzulässig. Nur die Hälfte der Dienste unterstützt Passkeys.",
+        "snippet": "Zwei Partner, sechs Beschäftigte, private Geräte unzulässig. Nur die Hälfte der Dienste…"
+      },
+      {
+        "url": "https://quelle-4.example/deep04",
+        "title": "Hersteller",
+        "body": "Synchronisation ist an das Plattformkonto gebunden. Gerätegebundene Schlüssel brauchen einen Ersatz.",
+        "snippet": "Synchronisation ist an das Plattformkonto gebunden. Gerätegebundene Schlüssel brauchen…"
+      }
+    ],
+    "deep05": [
+      {
+        "url": "https://quelle-4.example/deep05",
+        "title": "Verein",
+        "body": "Verarbeitet auch Gesundheitsdaten. Minimierung und Berechtigungen bisher ungeklärt.",
+        "snippet": "Verarbeitet auch Gesundheitsdaten. Minimierung und Berechtigungen bisher ungeklärt."
+      },
+      {
+        "url": "https://quelle-2.example/deep05",
+        "title": "Anbieter",
+        "body": "EU-Rechenzentrum, Support auch aus USA, Unterauftragnehmerliste auf Anfrage.",
+        "snippet": "EU-Rechenzentrum, Support auch aus USA, Unterauftragnehmerliste auf Anfrage."
+      },
+      {
+        "url": "https://quelle-3.example/deep05",
+        "title": "Transferregister",
+        "body": "Zertifizierung des konkreten Anbieters nicht nachgewiesen. Alternativen und Schutzmaßnahmen prüfen.",
+        "snippet": "Zertifizierung des konkreten Anbieters nicht nachgewiesen. Alternativen und…"
+      },
+      {
+        "url": "https://quelle-1.example/deep05",
+        "title": "Aufsicht",
+        "body": "EU-Speicherort alleine beseitigt mögliche Zugriffe aus Drittländern nicht. Auftragsverarbeitung und Rechtsgrundlage prüfen.",
+        "snippet": "EU-Speicherort alleine beseitigt mögliche Zugriffe aus Drittländern nicht.…"
+      }
+    ],
+    "deep06": [
+      {
+        "url": "https://quelle-2.example/deep06",
+        "title": "Studie B synthetisch",
+        "body": "80 erfahrene Entwickler im kontrollierten Crossover, Bearbeitungsdauer plus 15 Prozent, kleine Projekte.",
+        "snippet": "80 erfahrene Entwickler im kontrollierten Crossover, Bearbeitungsdauer plus 15 Prozent,…"
+      },
+      {
+        "url": "https://quelle-1.example/deep06",
+        "title": "Studie A synthetisch",
+        "body": "Randomisiert 240 Supportkräfte, Fälle je Stunde plus 12 Prozent, nur vier Wochen.",
+        "snippet": "Randomisiert 240 Supportkräfte, Fälle je Stunde plus 12 Prozent, nur vier Wochen."
+      },
+      {
+        "url": "https://quelle-3.example/deep06",
+        "title": "Studie C synthetisch",
+        "body": "Beobachtungsstudie 500 Sachbearbeiter, selbstberichtete Zeitersparnis 20 Prozent, freiwillige Teilnahme.",
+        "snippet": "Beobachtungsstudie 500 Sachbearbeiter, selbstberichtete Zeitersparnis 20 Prozent,…"
+      },
+      {
+        "url": "https://quelle-4.example/deep06",
+        "title": "Kommentar",
+        "body": "Die Studien sind fiktiv und liefern keinen Nachweis für reale Produktivitätsgewinne.",
+        "snippet": "Die Studien sind fiktiv und liefern keinen Nachweis für reale Produktivitätsgewinne."
+      }
+    ],
+    "deep07": [
+      {
+        "url": "https://quelle-3.example/deep07",
+        "title": "Haushalte",
+        "body": "Warenkorb A 40 Prozent Lebensmittel, B 10 Prozent. Übrige Ausgaben bilden den Rest.",
+        "snippet": "Warenkorb A 40 Prozent Lebensmittel, B 10 Prozent. Übrige Ausgaben bilden den Rest."
+      },
+      {
+        "url": "https://quelle-4.example/deep07",
+        "title": "Methodik",
+        "body": "Individuelle Ausgabenanteile unterscheiden sich von der amtlichen Durchschnittsgewichtung.",
+        "snippet": "Individuelle Ausgabenanteile unterscheiden sich von der amtlichen Durchschnittsgewichtung."
+      },
+      {
+        "url": "https://quelle-2.example/deep07",
+        "title": "Preisreihe",
+        "body": "Lebensmittel plus 6 Prozent, übrige Ausgaben plus 1 Prozent.",
+        "snippet": "Lebensmittel plus 6 Prozent, übrige Ausgaben plus 1 Prozent."
+      },
+      {
+        "url": "https://quelle-1.example/deep07",
+        "title": "Teststatistik Dezember",
+        "body": "VPI plus 2,2 Prozent, HVPI plus 2,5 Prozent zum Vorjahresmonat. Unterschiedliche Abdeckung und Gewichtung, HVPI für EU-Vergleiche.",
+        "snippet": "VPI plus 2,2 Prozent, HVPI plus 2,5 Prozent zum Vorjahresmonat. Unterschiedliche…"
+      }
+    ],
+    "deep08": [
+      {
+        "url": "https://quelle-1.example/deep08",
+        "title": "Betrieb",
+        "body": "Eigenbetrieb einmalig 12000 EUR, monatlich 800 für Betrieb, Personal und Strom. Planung 24 Monate.",
+        "snippet": "Eigenbetrieb einmalig 12000 EUR, monatlich 800 für Betrieb, Personal und Strom. Planung…"
+      },
+      {
+        "url": "https://quelle-3.example/deep08",
+        "title": "Kunde",
+        "body": "40 Nutzer heute, Wachstum auf 70 möglich. Vertrauliche Kundendaten nur mit dokumentierter Freigabe.",
+        "snippet": "40 Nutzer heute, Wachstum auf 70 möglich. Vertrauliche Kundendaten nur mit dokumentierter…"
+      },
+      {
+        "url": "https://quelle-2.example/deep08",
+        "title": "Anbieter",
+        "body": "Extern 30 EUR pro Person und Monat, keine Einrichtung. Ohne Zusatzvertrag Datenhaltung außerhalb EU möglich.",
+        "snippet": "Extern 30 EUR pro Person und Monat, keine Einrichtung. Ohne Zusatzvertrag Datenhaltung…"
+      },
+      {
+        "url": "https://quelle-4.example/deep08",
+        "title": "Pilot",
+        "body": "Interne Suche 82 Prozent richtige Belege, extern 88 Prozent bei nur 50 Fragen, keine Prüfung der Berechtigungsfilter.",
+        "snippet": "Interne Suche 82 Prozent richtige Belege, extern 88 Prozent bei nur 50 Fragen, keine…"
+      }
+    ]
+  },
+  "version": "preview-v2"
+}

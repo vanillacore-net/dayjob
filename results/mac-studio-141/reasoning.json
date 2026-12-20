@@ -1,0 +1,247 @@
+{
+  "muse-glimmer-1.5-30b": {
+    "tasks": 6,
+    "levels": {
+      "low": {
+        "values": {
+          "quality": 79.17,
+          "performance": 59.75,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 74.41,
+          "B": 74.41,
+          "C": 74.41,
+          "seconds": 30.39,
+          "eur": 0
+        },
+        "delta": {
+          "quality": 0.0,
+          "performance": 0.0,
+          "cost": 0,
+          "sovereignty": 0,
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0,
+          "seconds": 0.0,
+          "eur": 0
+        }
+      },
+      "medium": {
+        "values": {
+          "quality": 82.5,
+          "performance": 48.45,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 75.95,
+          "B": 75.95,
+          "C": 75.95,
+          "seconds": 49.6,
+          "eur": 0
+        },
+        "delta": {
+          "quality": 3.33,
+          "performance": -11.31,
+          "cost": 0,
+          "sovereignty": 0,
+          "A": 1.54,
+          "B": 1.54,
+          "C": 1.54,
+          "seconds": 19.21,
+          "eur": 0
+        }
+      },
+      "high": {
+        "values": {
+          "quality": 82.5,
+          "performance": 31.17,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 73.95,
+          "B": 73.95,
+          "C": 73.95,
+          "seconds": 124.39,
+          "eur": 0
+        },
+        "delta": {
+          "quality": 3.33,
+          "performance": -28.58,
+          "cost": 0,
+          "sovereignty": 0,
+          "A": -0.46,
+          "B": -0.46,
+          "C": -0.46,
+          "seconds": 94.01,
+          "eur": 0
+        }
+      },
+      "xhigh": {
+        "values": {
+          "quality": 82.08,
+          "performance": 30.69,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 73.62,
+          "B": 73.62,
+          "C": 73.62,
+          "seconds": 161.67,
+          "eur": 0
+        },
+        "delta": {
+          "quality": 2.92,
+          "performance": -29.06,
+          "cost": 0,
+          "sovereignty": 0,
+          "A": -0.78,
+          "B": -0.78,
+          "C": -0.78,
+          "seconds": 131.28,
+          "eur": 0
+        }
+      }
+    },
+    "best": {
+      "A": [
+        "medium"
+      ],
+      "B": [
+        "medium"
+      ],
+      "C": [
+        "medium"
+      ]
+    },
+    "selected_best": [
+      "medium"
+    ],
+    "auto_zero": []
+  },
+  "qwen4-35b-a3b": {
+    "tasks": 6,
+    "levels": {
+      "low": {
+        "values": {
+          "quality": 59.58,
+          "performance": 59.2,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 55.71,
+          "B": 55.71,
+          "C": 55.71,
+          "seconds": 38.09,
+          "eur": 0
+        },
+        "delta": {
+          "quality": 0.0,
+          "performance": 0.0,
+          "cost": 0,
+          "sovereignty": 0,
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0,
+          "seconds": 0.0,
+          "eur": 0
+        }
+      },
+      "off": {
+        "values": {
+          "quality": 60.42,
+          "performance": 77.04,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 58.34,
+          "B": 58.34,
+          "C": 58.34,
+          "seconds": 12.3,
+          "eur": 0
+        },
+        "delta": {
+          "quality": 0.83,
+          "performance": 17.84,
+          "cost": 0,
+          "sovereignty": 0,
+          "A": 2.62,
+          "B": 2.62,
+          "C": 2.62,
+          "seconds": -25.78,
+          "eur": 0
+        }
+      },
+      "high": {
+        "values": {
+          "quality": 65.0,
+          "performance": 48.41,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 59.89,
+          "B": 59.89,
+          "C": 59.89,
+          "seconds": 56.32,
+          "eur": 0
+        },
+        "delta": {
+          "quality": 5.42,
+          "performance": -10.79,
+          "cost": 0,
+          "sovereignty": 0,
+          "A": 4.17,
+          "B": 4.17,
+          "C": 4.17,
+          "seconds": 18.23,
+          "eur": 0
+        }
+      },
+      "xhigh": {
+        "values": {
+          "quality": 56.25,
+          "performance": 40.68,
+          "cost": 100,
+          "sovereignty": 100,
+          "A": 51.11,
+          "B": 51.11,
+          "C": 51.11,
+          "seconds": 76.87,
+          "eur": 0
+        },
+        "delta": {
+          "quality": -3.33,
+          "performance": -18.52,
+          "cost": 0,
+          "sovereignty": 0,
+          "A": -4.6,
+          "B": -4.6,
+          "C": -4.6,
+          "seconds": 38.78,
+          "eur": 0
+        }
+      }
+    },
+    "best": {
+      "A": [
+        "high"
+      ],
+      "B": [
+        "high"
+      ],
+      "C": [
+        "high"
+      ]
+    },
+    "selected_best": [
+      "high"
+    ],
+    "auto_zero": [
+      [
+        "low",
+        "web00"
+      ],
+      [
+        "high",
+        "web00"
+      ],
+      [
+        "xhigh",
+        "web00"
+      ]
+    ]
+  }
+}
