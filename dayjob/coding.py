@@ -147,13 +147,24 @@ def agent(case, ask, team, budget):
     events = []
     delegates = 0
     planned = reviewed = finished = False
-    for _ in range(budget):
-        msg = ask(messages, specs, "agent")
-        calls = msg.get("tool_calls")
-        if not isinstance(calls, list) or len(calls) != 1:
-            raise ProtocolError("expected one native call")
-        cid, name, args = parse_call(calls[0], specs)
-        messages.append(history_message(msg))
+    # Some OpenAI-compatible servers return batches even with parallel_tool_calls=false.
+    # Validate the entire batch before executing any side effects. One action costs one slot.
+    pending = []
+    for used in range(budget):
+        if not pending:
+            msg = ask(messages, specs, "agent")
+            calls = msg.get("tool_calls")
+            if not isinstance(calls, list) or not calls:
+                raise ProtocolError("missing native call")
+            if len(calls) > budget - used:
+                break
+            pending = [parse_call(call, specs) for call in calls]
+            if len({item[0] for item in pending}) != len(pending):
+                raise ProtocolError("duplicate tool call ID")
+            if any(item[1] == "finish" for item in pending[:-1]):
+                raise ProtocolError("finish must be last")
+            messages.append(history_message(msg))
+        cid, name, args = pending.pop(0)
         if name == "read":
             result = files[args["path"]]
         elif name == "write":
@@ -462,7 +473,16 @@ def main():
                             previous = json.loads(path.read_text())
                             if not a.resume or previous["config"] != config:
                                 p.error("incompatible existing trial")
-                            if previous["status"] not in ("inference", "sandbox"):
+                            legacy_batch = (
+                                previous["status"] == "protocol"
+                                and previous.get("error") == "expected one native call"
+                                and len(previous["trace"][-1].get("tool_calls") or [])
+                                > 1
+                            )
+                            if (
+                                previous["status"] not in ("inference", "sandbox")
+                                and not legacy_batch
+                            ):
                                 continue
                             archive = a.out / "interrupted"
                             archive.mkdir(exist_ok=True)

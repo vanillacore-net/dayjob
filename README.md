@@ -62,7 +62,7 @@ The harness reads synthetic PDF, DOCX and XLSX fixtures and renders model-produc
 
 ## DayJob Score: one dataset, several priorities
 
-[Mac Studio: nine models, 1,269 observations](results/mac-studio-141/README.md) · [offline inputs](results/mac-studio-141/measurements.json). This is a retrospective calculation, **not** a new run or proof of a privacy policy.
+[Mac Studio: nine models, 1,269 observations](results/mac-studio-141/README.md) · [offline inputs](results/mac-studio-141/measurements.json) · [separate six-task reasoning comparison](results/mac-studio-141/reasoning.md). This is a retrospective calculation, **not** a new run or proof of a privacy policy.
 
 ```sh
 file=results/mac-studio-141/measurements.json
@@ -175,13 +175,13 @@ For Qwen4-35B-A3B on a Strata endpoint use `--profile qwen4-35b-a3b --adapter st
 
 The report checks each trial against `manifest.json` and reports pass rates by difficulty, effort and mode. A missing trial or technical error leaves its cell unscored and returns a nonzero exit code. Budget exhaustion counts as a failed submission. Keep reports outside the run directory.
 
-Eight hard Travel repairs (217 hidden cases plus regressions) use native `read`, `write`, `test`, `finish` calls. Four expert architecture tasks test adapter and policy isolation and injection of substitute modules. These are executable design contracts, not open-ended design reviews. Team mode uses the same model with separate read-only architect and reviewer contexts. It requires delegation before changes and review after the final change. The default budget is 16 parent turns plus up to four delegated calls. Compare total time and tokens, not only parent turns. Old text-tool scores are not comparable.
+Eight hard Travel repairs (217 hidden cases plus regressions) use native `read`, `write`, `test`, `finish` calls. Four expert architecture tasks test adapter and policy isolation and injection of substitute modules. These are executable design contracts, not open-ended design reviews. Team mode uses the same model with separate read-only architect and reviewer contexts. It requires delegation before changes and review after the final change. The default budget is 16 parent tool actions including up to four delegations. Even if a provider returns a batch, each action consumes one slot; the runner validates the batch before executing it in order. Compare total time and tokens, not only parent turns. Old text-tool scores are not comparable.
 
 For 26 easy HumanEval repairs and 75 medium Python/JS implementations add `--corpus DIR`. Supply `DIR/humaneval.gz` (OpenAI HumanEval v1), `DIR/polyglot` (Aider-AI/polyglot-benchmark at `7e0611e77b54e2dea774cdc0aa00cf9f7ed6144f`) and Jest under `DIR/js` (`npm install --prefix DIR/js --ignore-scripts --save-exact jest@30.2.0`). Pull `docker.io/library/python:3.13-slim-trixie` and run `--control --corpus DIR` first. Third-party corpora remain subject to their own licenses. Direct tasks allow one repair after test feedback and run once per seed/effort, independent of solo/team. Difficulty labels describe task structure, not calibrated difficulty.
 
 Use `--case ID` or `--level easy|medium|hard|expert` to filter. `--adapter openai` sends reasoning_effort; `--adapter template` uses chat_template_kwargs (off disables thinking). Default effort omits the setting. Seeds and efforts are requested, not proof of backend compliance. Check server logs. Protocol, inference and sandbox errors are not wrong answers. Report them separately and do not rank incomplete runs. Use a fresh output directory for each run.
 
-After an interrupted Coding run, repeat the same command with `--resume`. The manifest must match. Transport and sandbox interruptions are archived under `interrupted/`; completed trials are not re-run. Never resume with a different backend or changed model weights.
+After an interrupted Coding run, repeat the same command with `--resume`. The manifest must match. Transport and sandbox interruptions and legacy protocol errors rejecting multiple native calls are archived under `interrupted/`; completed trials are not re-run. Never resume with a different backend or changed model weights.
 
 ## Publishing results
 

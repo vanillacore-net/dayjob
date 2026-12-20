@@ -30,6 +30,18 @@ class Coding(unittest.TestCase):
                             "function": {"name": name, "arguments": json.dumps(args)},
                         }
                     ]
+                if name == "batch":
+                    message["tool_calls"] = [
+                        {
+                            "type": "function",
+                            "id": str(i),
+                            "function": {
+                                "name": "read",
+                                "arguments": json.dumps({"path": path}),
+                            },
+                        }
+                        for i, path in enumerate(args)
+                    ]
             else:
                 self.assertEqual(len(data["messages"]), 2)
                 message = {"content": "Review complete."}
@@ -60,6 +72,20 @@ class Coding(unittest.TestCase):
         self.assertTrue(row["passed"])
         self.assertEqual(self.requests[1]["messages"][-1]["tool_call_id"], "1")
         self.assertEqual(self.requests[0]["reasoning_effort"], "high")
+
+    def test_native_batch(self):
+        row = self.run_case(
+            iter([("batch", ["index.js", "capabilities.js"]), ("finish", {})])
+        )
+        self.assertTrue(row["passed"])
+        self.assertEqual(
+            [msg["tool_call_id"] for msg in self.requests[1]["messages"][-2:]],
+            ["0", "1"],
+        )
+        self.assertEqual(len(row["events"]), 3)
+        row = self.run_case(iter([("batch", ["index.js"] * 7)]))
+        self.assertEqual(row["status"], "budget")
+        self.assertEqual(row["events"], [])
 
     def test_team(self):
         row = self.run_case(
