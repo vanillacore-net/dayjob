@@ -113,7 +113,7 @@ def report(folder):
         cell["seconds"] += row["seconds"]
         if design:
             origin = row["execution"]
-            if origin not in ("imported-serial", "paired"):
+            if origin not in ("imported-serial", "paired", "guarded"):
                 raise ValueError("unknown trial origin")
             cell[origin] += 1
             cell[origin + "_seconds"] += row["seconds"]

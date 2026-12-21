@@ -1,7 +1,6 @@
 """Run the 555-trial paired coding design, preserving full-matrix evidence."""
 
 import argparse
-import concurrent.futures
 import fcntl
 import hashlib
 import json
@@ -12,6 +11,7 @@ from types import SimpleNamespace
 
 import httpx
 
+from .availability import add_guard, guarded
 from .classic import corpus
 from .coding import VERSION, trial
 from .coding_report import plan
@@ -103,12 +103,13 @@ def prepare(args):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    add_guard(p)
     for name in ("source", "out", "corpus"):
         p.add_argument("--" + name, type=Path, required=True)
     p.add_argument("--model", required=True)
     p.add_argument("--profile", choices=PROFILES, required=True)
     p.add_argument("--base-url", required=True)
-    p.add_argument("--workers", type=int, choices=[1, 2], default=2)
+    p.add_argument("--workers", type=int, choices=[1], default=1)
     p.add_argument("--check", action="store_true")
     args = p.parse_args()
     if args.source.resolve() == args.out.resolve():
@@ -132,10 +133,10 @@ def main():
         meta_path = args.out / "design.meta"
         manifest = args.out / "manifest.json"
         if manifest.exists():
-            if (
-                json.loads(manifest.read_text()) != selected
-                or json.loads(meta_path.read_text()) != meta
-            ):
+            original = json.loads(meta_path.read_text())
+            if original.get("workers") == 2:
+                original["workers"] = 1
+            if json.loads(manifest.read_text()) != selected or original != meta:
                 raise ValueError("resume mismatch")
         else:
             atomic(meta_path, meta)
@@ -158,6 +159,7 @@ def main():
         def execute(job):
             dest, case, cfg = job
             for attempt in range(3):
+                admit()
                 row = trial(client, case, cfg)
                 if (
                     attempt == 2
@@ -169,7 +171,7 @@ def main():
                 archive.mkdir(exist_ok=True)
                 atomic(archive / (str(time.time_ns()) + "-" + dest.name), row)
                 time.sleep(10 * (attempt + 1))
-            row.update(execution="paired", workers=args.workers, ended_at=time.time())
+            row.update(execution="guarded", workers=1, ended_at=time.time())
             atomic(dest, row)
             print(dest.name, row["status"], flush=True)
             if row["status"] == "sandbox" or row.get("http_status") in (
@@ -189,30 +191,16 @@ def main():
             )
         )
         with (
+            guarded(args) as admit,
             httpx.Client(
                 base_url=args.base_url,
                 headers=headers,
                 timeout=httpx.Timeout(30, read=2400),
                 trust_env=False,
             ) as client,
-            concurrent.futures.ThreadPoolExecutor(args.workers) as pool,
         ):
-            jobs = iter(pending)
-            active = {
-                pool.submit(execute, j)
-                for j in [next(jobs, None) for _ in range(args.workers)]
-                if j
-            }
-            while active:
-                done, active = concurrent.futures.wait(
-                    active, return_when=concurrent.futures.FIRST_COMPLETED
-                )
-                for future in done:
-                    future.result()
-                for _ in done:
-                    job = next(jobs, None)
-                    if job:
-                        active.add(pool.submit(execute, job))
+            for job in pending:
+                execute(job)
 
 
 if __name__ == "__main__":

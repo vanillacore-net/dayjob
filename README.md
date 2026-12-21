@@ -165,13 +165,17 @@ podman pull docker.io/library/node:24-bookworm-slim
 uv run dayjob-coding --control
 uv run dayjob-coding --base-url http://localhost:8000/v1 --model MODEL \
   --profile qwen38-27b --adapter template --mode solo team \
-  --effort off low medium xhigh --seed 42 --repeats 3 --out runs/paired
+  --seed 42 --repeats 3 --out runs/paired \
+  --production-url https://gateway.example/v1 --production-id public-model \
+  --route-check /path/to/verify-placement --window-minutes 15
 uv run dayjob-coding-report runs/paired > paired-summary.json
 ```
 
 The example requires Qwen3.8-27B on llama.cpp. The [Qwen sampling profile](https://huggingface.co/Qwen/Qwen3.8-27B#best-practices) explicitly sets temperature, top-p/k, min-p, presence and repeat penalties by mode. It preserves returned reasoning in memory for follow-ups. Three repetitions are a DayJob protocol choice, not a universal model requirement. `--profile technical` defaults to greedy decoding and is for functional checks only. Do not compare it with sampled runs.
 
-For Qwen4-35B-A3B on a Strata endpoint use `--profile qwen4-35b-a3b --adapter strata --effort off low high xhigh --repeats 3` with the actual served alias. This adapter sends both the top-level effort and the template control, uses `repetition_penalty`, and rejects unsupported Medium. Use a separate output directory. Verify native tools and the backend's effective settings before comparing results; request acceptance alone is not proof of sampling behavior.
+For Qwen4-35B-A3B on a Strata endpoint use `--profile qwen4-35b-a3b --adapter strata --repeats 3` with the actual served alias. This adapter sends both the top-level effort and the template control, uses `repetition_penalty`, and rejects unsupported Medium. Use a separate output directory. Verify native tools and the backend's effective settings before comparing results; request acceptance alone is not proof of sampling behavior.
+
+The coding runner keeps three repetitions, not three separate full reasoning sweeps. Qwen3.8 defaults to XHigh and Qwen4 to High. Multi-effort diagnostics require explicit case selection. Both coding CLIs serialize live inference with one user-level host lock. For live runs provide an explicit admission window, a trusted placement verifier, and an independent HTTPS production endpoint authenticated with DAYJOB_PRODUCTION_KEY. The verifier receives public model ID, expected upstream model ID and benchmark base URL. It must exit nonzero unless independent physical placement has been confirmed. A catalog entry alone is not evidence. The gateway must then return the expected model ID and an OK completion before each trial. The window stops admission of new trials, not in-flight work. This lock does not coordinate separate operators or hosts.
 
 The report checks each trial against `manifest.json` and reports pass rates by difficulty, effort and mode. A missing trial or technical error leaves its cell unscored and returns a nonzero exit code. Budget exhaustion counts as a failed submission. Keep reports outside the run directory.
 
@@ -185,7 +189,7 @@ After an interrupted Coding run, repeat the same command with `--resume`. The ma
 
 ### Compact continuation of a full coding matrix
 
-`dayjob-coding-compact --source runs/full --out runs/paired-555 --profile qwen38-27b --model MODEL --base-url http://localhost:8000/v1 --corpus DIR --workers 2` imports compatible observations from a stopped 1,500-trial run and runs only missing trials. For Qwen4 on Strata use `--profile qwen4-35b-a3b`. The original directory is never modified. The source must use all four supported effort levels, both agent modes, seed 42, three repetitions and budget 16. Use the same backend and weights. Run `dayjob-coding-report runs/paired-555` to validate coverage.
+`dayjob-coding-compact --source runs/full --out runs/paired-555 --profile qwen38-27b --model MODEL --base-url http://localhost:8000/v1 --corpus DIR --check` validates compatibility with a stopped 1,500-trial run offline. Remove --check and supply the same production checks and window as above for serial continuation. For Qwen4 on Strata use `--profile qwen4-35b-a3b`. The original directory is never modified. The source must use all four supported effort levels, both agent modes, seed 42, three repetitions and budget 16. Use the same backend and weights. Run `dayjob-coding-report runs/paired-555` to validate coverage.
 
 `paired-555-v1` keeps all 375 primary observations (Qwen3.8 XHigh, Qwen4 High) and three other levels × 60 observations on a fixed sample. The 16 IDs in `dayjob/compact.py` were drawn retrospectively with Python Random(42) per sorted stratum: four each of fixes, Python and JavaScript implementations, two each of Travel and architecture. Compare reasoning only within `sample`, never against a full primary average. The primary total includes the primary sample exactly once. Imported serial and new concurrent trials are marked separately; their timings are not interchangeable. Request timeouts and context exhaustion stay visible and prevent a final score. Only connection failures before the first response receive limited retries. No new per-task time limit is applied retroactively.
 

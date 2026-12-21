@@ -12,6 +12,7 @@ from pathlib import Path
 
 import httpx
 
+from .availability import add_guard, guarded
 from .classic import corpus
 from .coding_report import plan
 from .repos import check, repositories
@@ -367,6 +368,7 @@ def trial(client, case, config):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    add_guard(p)
     p.add_argument("--corpus", type=Path)
     p.add_argument("--control", action="store_true")
     p.add_argument("--list", action="store_true")
@@ -391,7 +393,7 @@ def main():
     )
     p.add_argument("--mode", nargs="+", choices=["solo", "team"], default=["solo"])
     p.add_argument("--seed", type=int, default=42)
-    p.add_argument("--repeats", type=int, default=1)
+    p.add_argument("--repeats", type=int, default=3)
     p.add_argument("--budget", type=int, default=16)
     p.add_argument("--profile", choices=["technical", "qwen38-27b", "qwen4-35b-a3b"])
     p.add_argument("--temperature", type=float)
@@ -423,8 +425,12 @@ def main():
         or (a.temperature is not None and not 0 <= a.temperature <= 2)
     ):
         p.error("provide model, base URL, new output directory and valid budgets")
+    if len(a.effort) > 1 and not a.case:
+        p.error("multiple reasoning levels require explicit --case selection")
     if len(set(a.effort)) != len(a.effort) or len(set(a.mode)) != len(a.mode):
         p.error("duplicate matrix axis")
+    if a.effort == ["default"] and a.profile in ("qwen38-27b", "qwen4-35b-a3b"):
+        a.effort = ["xhigh" if a.profile == "qwen38-27b" else "high"]
     if not a.profile:
         p.error("explicit --profile required: technical, qwen38-27b or qwen4-35b-a3b")
     try:
@@ -441,12 +447,15 @@ def main():
         manifest_path.write_text(json.dumps(manifest, indent=2))
     key = os.getenv("DAYJOB_API_KEY")
     headers = {"Authorization": "Bearer " + key} if key else {}
-    with httpx.Client(
-        base_url=a.base_url,
-        headers=headers,
-        timeout=httpx.Timeout(30, read=2400),
-        trust_env=False,
-    ) as client:
+    with (
+        guarded(a) as admit,
+        httpx.Client(
+            base_url=a.base_url,
+            headers=headers,
+            timeout=httpx.Timeout(30, read=2400),
+            trust_env=False,
+        ) as client,
+    ):
         for i in range(a.repeats):
             for case in cases:
                 digest = hashlib.sha256(
@@ -484,11 +493,14 @@ def main():
                                 and not legacy_batch
                             ):
                                 continue
+                            admit()
                             archive = a.out / "interrupted"
                             archive.mkdir(exist_ok=True)
                             path.rename(
                                 archive / (str(time.time_ns()) + "-" + path.name)
                             )
+                        else:
+                            admit()
                         row = trial(client, case, config)
                         tmp = path.with_suffix(".tmp")
                         tmp.write_text(json.dumps(row, indent=2))
