@@ -20,6 +20,7 @@ dayjob = ["scenarios.json", "scenarios.en.json", "business.json", "travel.json"]
 [project.scripts]
 dayjob-coding = "dayjob.coding:main"
 dayjob-coding-report = "dayjob.coding_report:main"
+dayjob-coding-compact = "dayjob.compact:main"
 dayjob-review = "dayjob.business:main"
 dayjob-score = "dayjob.score:main"
 dayjob-utility = "dayjob.utility:main"

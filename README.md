@@ -183,6 +183,12 @@ Use `--case ID` or `--level easy|medium|hard|expert` to filter. `--adapter opena
 
 After an interrupted Coding run, repeat the same command with `--resume`. The manifest must match. Transport and sandbox interruptions and legacy protocol errors rejecting multiple native calls are archived under `interrupted/`; completed trials are not re-run. Never resume with a different backend or changed model weights.
 
+### Compact continuation of a full coding matrix
+
+`dayjob-coding-compact --source runs/full --out runs/paired-555 --profile qwen38-27b --model MODEL --base-url http://localhost:8000/v1 --corpus DIR --workers 2` imports compatible observations from a stopped 1,500-trial run and runs only missing trials. For Qwen4 on Strata use `--profile qwen4-35b-a3b`. The original directory is never modified. The source must use all four supported effort levels, both agent modes, seed 42, three repetitions and budget 16. Use the same backend and weights. Run `dayjob-coding-report runs/paired-555` to validate coverage.
+
+`paired-555-v1` keeps all 375 primary observations (Qwen3.8 XHigh, Qwen4 High) and three other levels × 60 observations on a fixed sample. The 16 IDs in `dayjob/compact.py` were drawn retrospectively with Python Random(42) per sorted stratum: four each of fixes, Python and JavaScript implementations, two each of Travel and architecture. Compare reasoning only within `sample`, never against a full primary average. The primary total includes the primary sample exactly once. Imported serial and new concurrent trials are marked separately; their timings are not interchangeable. Request timeouts and context exhaustion stay visible and prevent a final score. Only connection failures before the first response receive limited retries. No new per-task time limit is applied retroactively.
+
 ## Publishing results
 
 See [results](results/README.md) for the aggregate reporting format and submission policy.
