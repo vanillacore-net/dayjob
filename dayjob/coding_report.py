@@ -37,10 +37,19 @@ def report(folder):
     if not expected or actual - set(expected):
         raise ValueError("empty plan or unexpected files")
     cells = defaultdict(Counter)
+    design_path = folder / "design.meta"
+    design = json.loads(design_path.read_text()) if design_path.exists() else None
+    if design and design["design"] != "paired-555-v1":
+        raise ValueError("unknown design")
     digests = {}
     for filename, spec in expected.items():
         config = spec["config"]
-        cell = cells[(spec["level"], config["effort"], config["mode"])]
+        scope = "full"
+        if design:
+            scope = "sample" if spec["case"] in design["sample"] else "primary-only"
+            if scope == "primary-only" and config["effort"] != design["primary"]:
+                raise ValueError("unpaired effort outside sample")
+        cell = cells[(scope, spec["level"], config["effort"], config["mode"])]
         cell["planned"] += 1
         if filename not in actual:
             continue
@@ -102,6 +111,12 @@ def report(folder):
         cell[status] += 1
         cell["completed"] += 1
         cell["seconds"] += row["seconds"]
+        if design:
+            origin = row["execution"]
+            if origin not in ("imported-serial", "paired", "guarded"):
+                raise ValueError("unknown trial origin")
+            cell[origin] += 1
+            cell[origin + "_seconds"] += row["seconds"]
         for event in row["trace"]:
             usage = event.get("usage") or {}
             cell["calls"] += 1
@@ -113,12 +128,13 @@ def report(folder):
             else:
                 cell["tokens"] += usage["total_tokens"]
     groups = []
-    for (level, effort, mode), c in cells.items():
+    for (scope, level, effort, mode), c in cells.items():
         valid = c["completed"] == c["planned"] and not any(
             c[k] for k in ("protocol", "inference", "sandbox")
         )
         groups.append(
             dict(
+                scope=scope,
                 level=level,
                 effort=effort,
                 mode=mode,
@@ -126,7 +142,24 @@ def report(folder):
                 score=round(100 * c["pass"] / c["planned"], 2) if valid else None,
             )
         )
-    return dict(planned=len(expected), completed=len(actual), cells=groups)
+    result = dict(planned=len(expected), completed=len(actual), cells=groups)
+    if design:
+        primary = design["primary"]
+        totals = Counter()
+        for cell in groups:
+            if cell["effort"] == primary:
+                totals.update(cell["counts"])
+        if totals["planned"] != 375 or len(expected) != 555:
+            raise ValueError("incomplete paired design")
+        complete = totals["completed"] == 375 and not any(
+            totals[k] for k in ("protocol", "inference", "sandbox")
+        )
+        result["primary"] = dict(
+            effort=primary,
+            counts=dict(totals),
+            score=round(100 * totals["pass"] / 375, 2) if complete else None,
+        )
+    return result
 
 
 def main():
